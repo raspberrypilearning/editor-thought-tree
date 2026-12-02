@@ -2,9 +2,9 @@
 
 The roots get longer, then the sad tree disappears.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
-
 You're still working on the **sad tree sprite**.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 1
 

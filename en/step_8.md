@@ -2,9 +2,9 @@
 
 More costumes make the happy tree move while it is on the stage.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
 You're still working on the **happy tree sprite**.
+
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 1
 
@@ -60,12 +60,16 @@ end
 
 ## Step 7
 
-Hide the happy tree when it receives a new message called `end of thought`{:class="block3events"}.
+Add a `when I receive`{:class="block3events"} block to the code area, away from your other scripts.
 
-Add this as a separate script.
+Click its drop-down and choose **New message**, then name this one `end of thought`{:class="block3events"}.
+
+## Step 8
+
+Hide the happy tree when it receives the message.
 
 ```blocks3
-+when I receive [end of thought v]
+when I receive [end of thought v]
 +hide
 ```
 

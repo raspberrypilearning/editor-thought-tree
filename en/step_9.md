@@ -2,11 +2,13 @@
 
 A second costume gives the sad tree something to animate with.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
-
 ## Step 1
 
-Click on the **sad tree sprite**, then open the **Costumes** tab.
+Click on the **sad tree sprite**.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+
+Open the **Costumes** tab.
 
 ## Step 2
 

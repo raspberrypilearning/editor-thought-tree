@@ -4,11 +4,11 @@ Hide the tree when it is clicked, so that another tree can take its place.
 
 The starter project is open beside these instructions, with three tree sprites ready to use.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
-
 ## Step 1
 
 Click on the **original tree sprite**.
+
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 ## Step 2
 

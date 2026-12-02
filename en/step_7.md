@@ -2,11 +2,13 @@
 
 A second costume gives the happy tree something to animate with.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
 ## Step 1
 
-Click on the **happy tree sprite**, then open the **Costumes** tab.
+Click on the **happy tree sprite**.
+
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+
+Open the **Costumes** tab.
 
 ![The Costumes tab in Scratch.](images/costumes-tab.png){:width="450px"}
 

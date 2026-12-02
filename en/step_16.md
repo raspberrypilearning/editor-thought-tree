@@ -2,11 +2,13 @@
 
 A backdrop sets the scene behind the tree.
 
-![stage](images/stage-sprite.png){:width="100px"}
-
 ## Step 1
 
-Click on the **Stage**, then click **Choose a Backdrop**.
+Click on the **Stage**.
+
+![stage](images/stage-sprite.png){:width="100px"}
+
+Click **Choose a Backdrop**.
 
 ![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
 

@@ -2,11 +2,11 @@
 
 The sad tree works in the same way, with a message of its own.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
-
 ## Step 1
 
 Click on the **sad tree sprite**.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
@@ -19,12 +19,16 @@ Hide the sad tree when the **Green Flag** is clicked.
 
 ## Step 3
 
-Show the sad tree when it receives a new message called `sad mood`{:class="block3events"}.
+Add a `when I receive`{:class="block3events"} block to the code area, away from your first script.
 
-Add this as a separate script.
+Click its drop-down and choose **New message**, then name this one `sad mood`{:class="block3events"}.
+
+## Step 4
+
+Show the sad tree when it receives the message.
 
 ```blocks3
-+when I receive [sad mood v]
+when I receive [sad mood v]
 +show
 ```
 

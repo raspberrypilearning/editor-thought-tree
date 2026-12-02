@@ -2,11 +2,11 @@
 
 The sad tree shows a thought too, using a copy of the script you already have.
 
-![speech sprite](images/speech-sprite.png){:width="100px"}
-
 ## Step 1
 
 Click on the **speech sprite**.
+
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 Right-click the `when I receive`{:class="block3events"} block at the top of your `happy mood`{:class="block3events"} script.
 

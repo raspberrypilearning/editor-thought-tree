@@ -2,9 +2,9 @@
 
 The thought stays on the stage for as long as the tree animation lasts.
 
-![speech sprite](images/speech-sprite.png){:width="100px"}
-
 You're still working on the **speech sprite**.
+
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 ## Step 1
 

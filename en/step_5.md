@@ -2,9 +2,9 @@
 
 The number `1` sends the `happy mood`{:class="block3events"} message.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
-
 You're still working on the **original tree sprite**.
+
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 ## Step 1
 
@@ -47,6 +47,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that the happy tree appears when `choose mood`{:class="block3variables"} is `1`, and that the stage stays empty when it is `2`.
+Click the **Green Flag** and click on the tree until `choose mood`{:class="block3variables"} is `1`, then check that the happy tree appears.
 
 ![The happy tree appears when the variable shows 1.](images/step_5.gif){:width="450px"}
