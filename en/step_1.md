@@ -1,45 +1,38 @@
-## What you will make
-OR
-## What you will do - change meta if you use this
+## Show and hide the tree
 
-A brief description - one or two sentences. 
+Hide the tree when it is clicked, so that another tree can take its place.
 
---- print-only ---
+The starter project is open beside these instructions, with three tree sprites ready to use.
 
-![ALT TEXT](images/IMAGE.png)
+![original tree sprite](images/original-tree-sprite.png){:width="80px"}
 
---- /print-only ---
+## Step 1
 
---- no-print ---
+Click on the **original tree sprite**.
 
-[Editor embed](https://editor.raspberrypi.org/en/embed/viewer/project-slug)
+## Step 2
 
---- /no-print ---
+Show the tree in front of the other sprites when the **Green Flag** is clicked.
 
---- no-print ---
+```blocks3
++when green flag clicked
++go to [front v] layer
++show
+```
 
-Video embed
+## Step 3
 
-<video width="640" height="360" controls>
-<source src="images/videoname.mp4" type="video/mp4">
-</video>
+Hide the tree when it is clicked.
 
-Youtube embed 
-<html>
-<div style="position: relative; overflow: hidden; padding-top: 56.25%;">
-<iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/XXXXXXXXX?rel=0&cc_load_policy=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
-</iframe>
-</div><br>
-</html>
+Add this as a separate script.
 
-Scratch embed
-<div class="scratch-preview">
- <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/XXXXXXXXX/?autostart=false" frameborder="0"></iframe>
-</div>
+```blocks3
++when this sprite clicked
++hide
+```
 
---- /no-print ---
+## Now run your code
 
-### You will need:
-- a
-- b
-- c
+Click the **Green Flag** and click on the tree to check that it disappears.
+
+![The tree disappears when it is clicked.](images/step_1.gif){:width="450px"}

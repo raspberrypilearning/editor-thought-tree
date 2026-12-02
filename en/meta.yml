@@ -1,15 +1,31 @@
-title: Project title in sentence case
+title: Thought tree
 hero_image: images/banner.png
-description: A short description of the project
+description: Make a tree that changes costume and says a thought when you click on it
 listed: false
-landing: false
+landing: true
 pdf: false
 steps:
-  - title: What you will make
-  - title: Step title
+  - title: Show and hide the tree
     completion:
-      - engaged      
-  - title: Challenge
+      - engaged
+  - title: Show the happy tree
+  - title: Show the sad tree
+  - title: Choose a number
+  - title: Choose the happy tree
+  - title: Choose the sad tree
+  - title: Change a happy costume
+  - title: Animate the happy tree
+  - title: Change a sad costume
+  - title: Animate the sad tree
+  - title: Add a speech sprite
+  - title: Choose a thought
+  - title: Finish the thought
+  - title: Show the original tree again
+  - title: Add thoughts to the sad mood
+  - title: Choose a backdrop
+    completion:
+      - internal
+  - title: Challenges
     challenge: true
     completion:
       - external

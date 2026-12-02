@@ -1,0 +1,4 @@
+name: "Thought tree"
+identifier: "editor-thought-tree-starter"
+type: 'code_editor_scratch'
+build: true

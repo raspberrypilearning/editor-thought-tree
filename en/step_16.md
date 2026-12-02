@@ -1,0 +1,23 @@
+## Choose a backdrop
+
+A backdrop sets the scene behind the tree.
+
+![stage](images/stage-sprite.png){:width="80px"}
+
+## Step 1
+
+Click on the **Stage**, then click **Choose a Backdrop**.
+
+![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
+
+## Step 2
+
+Choose a backdrop from the library.
+
+![The backdrop library.](images/backdrop-list.png){:width="450px"}
+
+## Now run your code
+
+Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
+
+![The finished project with a backdrop behind the tree.](images/step_16.png){:width="450px"}
