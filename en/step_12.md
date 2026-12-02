@@ -2,7 +2,7 @@
 
 A list holds the thoughts, and the code picks one of them at random.
 
-![speech sprite](images/speech-sprite.png){:width="80px"}
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 You're still working on the **speech sprite**.
 

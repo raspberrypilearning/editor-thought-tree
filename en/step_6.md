@@ -2,7 +2,7 @@
 
 The number `2` sends the `sad mood`{:class="block3events"} message.
 
-![original tree sprite](images/original-tree-sprite.png){:width="80px"}
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 You're still working on the **original tree sprite**.
 

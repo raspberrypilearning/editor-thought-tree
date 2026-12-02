@@ -2,7 +2,7 @@
 
 A second costume gives the sad tree something to animate with.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="80px"}
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 1
 

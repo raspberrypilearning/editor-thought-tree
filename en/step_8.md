@@ -2,7 +2,7 @@
 
 More costumes make the happy tree move while it is on the stage.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="80px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 You're still working on the **happy tree sprite**.
 

@@ -2,7 +2,7 @@
 
 A backdrop sets the scene behind the tree.
 
-![stage](images/stage-sprite.png){:width="80px"}
+![stage](images/stage-sprite.png){:width="100px"}
 
 ## Step 1
 

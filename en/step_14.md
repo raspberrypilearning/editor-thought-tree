@@ -2,7 +2,7 @@
 
 The original tree appears at the end, ready to be clicked again.
 
-![original tree sprite](images/original-tree-sprite.png){:width="80px"}
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 Click on the **original tree sprite**.
 

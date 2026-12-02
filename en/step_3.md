@@ -2,7 +2,7 @@
 
 The sad tree works in the same way, with a message of its own.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="80px"}
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 1
 

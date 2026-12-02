@@ -6,7 +6,7 @@ The happy tree stays hidden until it receives a message.
 
 Click on the **happy tree sprite**.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="80px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 

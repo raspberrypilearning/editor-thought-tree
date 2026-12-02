@@ -2,7 +2,7 @@
 
 The sad tree shows a thought too, using a copy of the script you already have.
 
-![speech sprite](images/speech-sprite.png){:width="80px"}
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 ## Step 1
 

@@ -14,7 +14,7 @@ Name the new sprite **speech**.
 
 Leave its costume empty.
 
-![speech sprite](images/speech-sprite.png){:width="80px"}
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 ## Step 3
 

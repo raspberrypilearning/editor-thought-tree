@@ -2,7 +2,7 @@
 
 A second costume gives the happy tree something to animate with.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="80px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 1
 

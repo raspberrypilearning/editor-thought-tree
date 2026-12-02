@@ -2,7 +2,7 @@
 
 A random number decides which tree appears.
 
-![original tree sprite](images/original-tree-sprite.png){:width="80px"}
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 Click on the **original tree sprite**.
 
