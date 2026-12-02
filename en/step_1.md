@@ -43,12 +43,10 @@ hide
 > Click the drop-down and choose **New message**.
 >
 > ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 5
-
-Name the message `happy mood`{:class="block3events"}, then click **OK**.
-
-![The New Message window with happy mood typed in.](images/happy-message.png){:width="250px"}
+>
+> Name the message `happy mood`{:class="block3events"}, then click **OK**.
+>
+> ![The New Message window with happy mood typed in.](images/happy-message.png){:width="250px"}
 
 ## Now run your code
 
