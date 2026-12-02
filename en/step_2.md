@@ -10,7 +10,7 @@ Click on the **happy tree sprite**.
 
 ## Step 2
 
-Hide the happy tree when the **Green Flag** is clicked.
+Hide the happy tree.
 
 ```blocks3
 +when green flag clicked
@@ -21,8 +21,6 @@ Hide the happy tree when the **Green Flag** is clicked.
 
 Show the happy tree when it receives `happy mood`{:class="block3events"}.
 
-Add this as a separate script.
-
 ```blocks3
 +when I receive [happy mood v]
 +show
@@ -30,6 +28,6 @@ Add this as a separate script.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that the happy tree appears in its place.
+Click on the tree to check that the happy tree appears in its place.
 
 ![The happy tree appears when the tree is clicked.](images/step_2.gif){:width="450px"}

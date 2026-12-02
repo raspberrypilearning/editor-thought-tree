@@ -23,8 +23,6 @@ Hide the tree when it is clicked.
 
 Show the tree again when the **Green Flag** is clicked.
 
-Add this as a separate script.
-
 ```blocks3
 +when green flag clicked
 +show
@@ -32,17 +30,7 @@ Add this as a separate script.
 
 ## Step 4
 
-Add a `broadcast`{:class="block3events"} block below `hide`{:class="block3looks"}.
-
-Click its drop-down and choose **New message**.
-
-![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 5
-
-Name the message `happy mood`{:class="block3events"}, then click **OK**.
-
-![The New Message window with happy mood typed in.](images/name-message.png){:width="250px"}
+Broadcast "happy mood" message, which will be used in the next step to change sprites.
 
 ```blocks3
 when this sprite clicked
@@ -50,14 +38,20 @@ hide
 +broadcast (happy mood v)
 ```
 
-## Now run your code
-
-Click the **Green Flag** and click on the tree to check that it disappears, then click the **Green Flag** again to bring it back.
-
-![The tree disappears when it is clicked.](images/step_1.gif){:width="450px"}
-
 > [!TIP]
 >
-> A broadcast sends a message to every sprite at the same time.
+> Click the drop-down and choose **New message**.
 >
-> Nothing is listening for `happy mood`{:class="block3events"} yet, so the next step adds a sprite that is.
+> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
+
+## Step 5
+
+Name the message `happy mood`{:class="block3events"}, then click **OK**.
+
+![The New Message window with happy mood typed in.](images/happy-message.png){:width="250px"}
+
+## Now run your code
+
+Click on the tree to check that it disappears, then click the **Green Flag** again to bring it back.
+
+![The tree disappears when it is clicked.](images/step_1.gif){:width="450px"}

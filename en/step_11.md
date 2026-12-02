@@ -1,10 +1,10 @@
 ## Say a random thought
 
-The speech sprite picks one of your thoughts instead of saying Hello!.
+The thoughts sprite picks one of your thoughts instead of saying Hello!.
 
-![speech sprite](images/speech-sprite.png){:width="100px"}
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
-You're still working on the **speech sprite**.
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 

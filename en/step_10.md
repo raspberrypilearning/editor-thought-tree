@@ -2,9 +2,9 @@
 
 A list holds all the thoughts the tree can say.
 
-![speech sprite](images/speech-sprite.png){:width="100px"}
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
-You're still working on the **speech sprite**.
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 

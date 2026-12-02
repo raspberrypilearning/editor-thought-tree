@@ -21,8 +21,6 @@ Hide the sad tree when the **Green Flag** is clicked.
 
 Show the sad tree when it receives `sad mood`{:class="block3events"}.
 
-Add this as a separate script.
-
 ```blocks3
 +when I receive [sad mood v]
 +show

@@ -1,4 +1,4 @@
-## Add a speech sprite
+## Add a thoughts sprite
 
 A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
 
@@ -10,23 +10,23 @@ Hover over **Choose a Sprite**, then click **Paint**.
 
 ## Step 2
 
-Name the new sprite **speech**.
+Name the new sprite **thoughts**.
 
 Leave its costume empty.
 
-![speech sprite](images/speech-sprite.png){:width="100px"}
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
 ## Step 3
 
 Set the sprite's **x** position to `40` and its **y** position to `80`.
 
-![The sprite panel with x set to 40 and y set to 80.](images/speech-position.png){:width="250px"}
+![The sprite panel with x set to 40 and y set to 80.](images/thought-position.png){:width="250px"}
 
 ## Step 4
 
 Open the **Code** tab.
 
-Say a message for `3` seconds when the speech sprite receives `happy mood`{:class="block3events"}.
+Say a message for `3` seconds when the thoughts sprite receives `happy mood`{:class="block3events"}.
 
 ```blocks3
 +when I receive [happy mood v]

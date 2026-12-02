@@ -12,8 +12,6 @@ Click on the **original tree sprite**.
 
 Show this sprite when it receives `end of thought`{:class="block3events"}.
 
-Add this as a separate script.
-
 ```blocks3
 +when I receive [end of thought v]
 +show
