@@ -2,9 +2,13 @@
 
 The original tree appears at the end, ready to be clicked again.
 
+## Step 1
+
 Click on the **original tree sprite**.
 
 ![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+
+## Step 2
 
 Show this sprite when it receives `end of thought`{:class="block3events"}.
 
