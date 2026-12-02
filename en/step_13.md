@@ -1,58 +1,48 @@
-## Finish the thought
+## End the sad thought
 
-The thought stays on the stage for as long as the tree animation lasts.
-
-You're still working on the **speech sprite**.
-
-![speech sprite](images/speech-sprite.png){:width="100px"}
+The sad tree ends its animation the same way.
 
 ## Step 1
 
-Wait `0.5` seconds five times, to match the tree animation.
+Click on the **sad tree sprite**.
 
-```blocks3
-when I receive [happy mood v]
-show
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v])
-+repeat (5)
-wait (0.5) seconds
-+end
-```
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Wait `1` second after the loop, then clear the speech bubble with an empty `say`{:class="block3looks"} block.
+Broadcast `end of thought`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
 
 ```blocks3
-when I receive [happy mood v]
+when I receive [sad mood v]
 show
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v])
 repeat (5)
+next costume
 wait (0.5) seconds
 end
-+wait (1) seconds
-+say []
+wait (1) seconds
+switch costume to (sad mood1 v)
++broadcast (end of thought v)
 ```
 
 ## Step 3
 
-Broadcast `end of thought`{:class="block3events"} at the end, then hide the speech sprite.
+Hide the sad tree after the broadcast.
 
 ```blocks3
-when I receive [happy mood v]
+when I receive [sad mood v]
 show
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v])
 repeat (5)
+next costume
 wait (0.5) seconds
 end
 wait (1) seconds
-say []
-+broadcast (end of thought v)
+switch costume to (sad mood1 v)
+broadcast (end of thought v)
 +hide
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that the thought and the happy tree disappear at the end of the animation.
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that it disappears when its animation finishes.
 
-![The thought and the happy tree disappear together.](images/step_13.gif){:width="450px"}
+![The sad tree disappears at the end of its animation.](images/step_13.gif){:width="450px"}

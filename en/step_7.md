@@ -1,61 +1,43 @@
-## Change a happy costume
+## Draw the sad costumes
 
-A second costume gives the happy tree something to animate with.
+Six costumes with longer roots give the sad tree its animation.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+
+You're still working on the **sad tree sprite**.
 
 ## Step 1
 
-Click on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
 Open the **Costumes** tab.
-
-![The Costumes tab in Scratch.](images/costumes-tab.png){:width="450px"}
 
 ## Step 2
 
-Right-click costume1 and choose **duplicate**.
-
-![The costume menu with duplicate selected.](images/duplicate-costume.png){:width="250px"}
+Right-click sad mood1 and choose **duplicate**.
 
 ## Step 3
 
-Select costume2.
+Use the **Reshape** tool to select the blue trunk in sad mood2.
 
-Use the **Select** tool to move one coloured spiral a small amount.
-
-Keep the trunk where it is.
-
-![One spiral moved a small amount in costume2.](images/move-spiral.png){:width="450px"}
-
-> [!TIP]
->
-> If the whole drawing is selected, click **Ungroup** to select a smaller part of it.
+![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
 
 ## Step 4
 
-Open the **Code** tab.
+Drag a point at the bottom of the trunk to make one root longer.
 
-Start the happy tree on costume1.
+Keep the top of the trunk where it is.
 
-```blocks3
-when green flag clicked
-hide
-+switch costume to (costume1 v)
-```
+![A root point dragged downwards.](images/longer-root.png){:width="450px"}
+
+> [!TIP]
+>
+> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
 
 ## Step 5
 
-Switch to costume2 when the happy tree appears.
+Duplicate sad mood2, then make the roots a little longer again.
 
-```blocks3
-when I receive [happy mood v]
-show
-+switch costume to (costume2 v)
-```
+Repeat this until you have `6` costumes.
 
-## Now run your code
+![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that it uses your changed costume.
-
-![The happy tree appears using the second costume.](images/step_7.png){:width="450px"}
+**Test:** Click each costume in turn. Check that the roots grow a little longer each time.

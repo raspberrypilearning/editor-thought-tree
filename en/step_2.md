@@ -1,6 +1,6 @@
 ## Show the happy tree
 
-The happy tree stays hidden until it receives a message.
+The happy tree stays hidden until it receives the `happy mood`{:class="block3events"} message.
 
 ## Step 1
 
@@ -19,35 +19,17 @@ Hide the happy tree when the **Green Flag** is clicked.
 
 ## Step 3
 
-Add a `when I receive`{:class="block3events"} block to the code area, away from your first script.
+Show the happy tree when it receives `happy mood`{:class="block3events"}.
 
-Click its drop-down and choose **New message**.
-
-![The when I receive drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 4
-
-Name the message `happy mood`{:class="block3events"}, then click **OK**.
-
-![The New Message window with happy mood typed in.](images/name-message.png){:width="250px"}
-
-## Step 5
-
-Show the happy tree when it receives the message.
+Add this as a separate script.
 
 ```blocks3
-when I receive [happy mood v]
++when I receive [happy mood v]
 +show
 ```
 
-> [!TIP]
->
-> A broadcast sends a message to every sprite at the same time.
->
-> The message is how one sprite starts another sprite's code.
-
 ## Now run your code
 
-Click the **Green Flag**, click on the tree, then click your `when I receive`{:class="block3events"} script in the code area to check that the happy tree appears.
+Click the **Green Flag** and click on the tree to check that the happy tree appears in its place.
 
-![The happy tree appears on the stage.](images/step_2.gif){:width="450px"}
+![The happy tree appears when the tree is clicked.](images/step_2.gif){:width="450px"}

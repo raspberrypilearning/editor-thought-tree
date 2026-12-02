@@ -1,61 +1,61 @@
-## Add a speech sprite
+## Say a random thought
 
-A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
-
-## Step 1
-
-Hover over **Choose a Sprite**, then click **Paint**.
-
-![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
-
-## Step 2
-
-Name the new sprite **speech**.
-
-Leave its costume empty.
+The speech sprite picks one of your thoughts instead of saying Hello!.
 
 ![speech sprite](images/speech-sprite.png){:width="100px"}
 
+You're still working on the **speech sprite**.
+
+## Step 1
+
+Say the first thought in the list instead of Hello!.
+
+```blocks3
+when I receive [happy mood v]
+say (item (1) of [thoughts v]) for (3) seconds
+```
+
+**Test:** Click the script in the code area. Check that the speech bubble shows your first thought.
+
+## Step 2
+
+Change the `1` to a random number between `1` and `3`.
+
+```blocks3
+when I receive [happy mood v]
+say (item (pick random (1) to (3)) of [thoughts v]) for (3) seconds
+```
+
 ## Step 3
 
-Set the sprite's **x** position to `40` and its **y** position to `80`.
+Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
 
-![The sprite panel with x set to 40 and y set to 80.](images/speech-position.png){:width="250px"}
+```blocks3
+when I receive [happy mood v]
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+```
 
 ## Step 4
 
-Open the **Code** tab.
-
-Clear the speech bubble and hide the sprite when the **Green Flag** is clicked.
-
-Leave the text space in the `say`{:class="block3looks"} block empty.
+Make the same change in your `sad mood`{:class="block3events"} script.
 
 ```blocks3
-+when green flag clicked
-+say []
-+hide
+when I receive [sad mood v]
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
 ```
 
 ## Step 5
 
-Show a message when the speech sprite receives `happy mood`{:class="block3events"}.
-
-Add this as a separate script.
-
-```blocks3
-+when I receive [happy mood v]
-+show
-+say [Hello!]
-```
+Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that a speech bubble says Hello! while the tree changes costume.
+Click the **Green Flag** and click on the tree several times to check that a different thought appears.
 
-![A speech bubble saying Hello! beside the happy tree.](images/step_11.gif){:width="450px"}
+![Different thoughts appear in the speech bubble.](images/step_11.gif){:width="450px"}
 
 > [!TIP]
 >
-> The sprite has an empty costume, so only its speech bubble is visible.
+> The list length is the number of thoughts in the list.
 >
-> It still needs a `show`{:class="block3looks"} block before the bubble appears.
+> Using it here means you can add more thoughts without changing your code.

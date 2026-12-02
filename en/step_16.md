@@ -1,25 +1,19 @@
-## Choose a backdrop
+## Challenges
 
-A backdrop sets the scene behind the tree.
+Make the thought tree your own.
 
-## Step 1
+## Write more thoughts
 
-Click on the **Stage**.
+Add more thoughts to your list.
 
-![stage](images/stage-sprite.png){:width="100px"}
+Try a sentence that reads differently with each tree.
 
-Click **Choose a Backdrop**.
+## Add a third tree
 
-![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
+Draw another tree with its own costumes.
 
-## Step 2
+Give it a new message, and add it to the random choice.
 
-Choose a backdrop from the library.
+## Add sound
 
-![The backdrop library.](images/backdrop-list.png){:width="450px"}
-
-## Now run your code
-
-Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
-
-![The finished project with a backdrop behind the tree.](images/step_16.png){:width="450px"}
+Choose a sound for each tree, and play it when that tree appears.

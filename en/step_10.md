@@ -1,91 +1,38 @@
-## Animate the sad tree
+## Add a list of thoughts
 
-The roots get longer, then the sad tree disappears.
+A list holds all the thoughts the tree can say.
 
-You're still working on the **sad tree sprite**.
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+You're still working on the **speech sprite**.
 
 ## Step 1
 
-Open the **Costumes** tab and duplicate sad mood2.
+Open **Variables**, then click **Make a List**.
+
+![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
 
 ## Step 2
 
-Use the **Reshape** tool to make another small change to the roots.
+Name the list `thoughts`{:class="block3variables"}.
+
+Select 'For all sprites', then click **OK**.
 
 ## Step 3
 
-Repeat this until you have `6` costumes.
+Click the **+** button on the list display to add a thought.
 
-Make the roots a little longer in each costume.
+Write your own, or use this one.
 
-![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
+- It is okay to have a wobbly day.
 
 ## Step 4
 
-Open the **Code** tab.
+Add two more thoughts the same way.
 
-Remove the `switch costume to`{:class="block3looks"} block from your `sad mood`{:class="block3events"} script.
+- Someone is glad you are here today.
+- Rest is part of growing too.
 
-## Step 5
+**Test:** Check that your three thoughts appear in the `thoughts`{:class="block3variables"} list on the **Stage**.
 
-Change costume five times, with a short wait each time.
-
-```blocks3
-when I receive [sad mood v]
-show
-+repeat (5)
-next costume
-wait (0.5) seconds
-+end
-```
-
-## Step 6
-
-Wait `1` second after the loop, then switch back to sad mood.
-
-```blocks3
-when I receive [sad mood v]
-show
-repeat (5)
-next costume
-wait (0.5) seconds
-end
-+wait (1) seconds
-+switch costume to (sad mood v)
-```
-
-## Step 7
-
-Broadcast `end of thought`{:class="block3events"} at the end, then hide the sad tree.
-
-```blocks3
-when I receive [sad mood v]
-show
-repeat (5)
-next costume
-wait (0.5) seconds
-end
-wait (1) seconds
-switch costume to (sad mood v)
-+broadcast (end of thought v)
-+hide
-```
-
-## Step 8
-
-Hide the sad tree when it receives `end of thought`{:class="block3events"}.
-
-Add this as a separate script.
-
-```blocks3
-+when I receive [end of thought v]
-+hide
-```
-
-## Now run your code
-
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that the roots get longer before it disappears.
-
-![The sad tree's roots get longer, then it disappears.](images/step_10.gif){:width="450px"}
+![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}

@@ -1,39 +1,43 @@
-## Show the sad tree
+## Draw the happy costumes
 
-The sad tree works in the same way, with a message of its own.
+Six costumes give the happy tree an animation to play.
 
 ## Step 1
 
-Click on the **sad tree sprite**.
+Click on the **happy tree sprite**.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Hide the sad tree when the **Green Flag** is clicked.
+Open the **Costumes** tab.
 
-```blocks3
-+when green flag clicked
-+hide
-```
+![The Costumes tab in Scratch.](images/costumes-tab.png){:width="450px"}
 
 ## Step 3
 
-Add a `when I receive`{:class="block3events"} block to the code area, away from your first script.
+Right-click happy tree1 and choose **duplicate**.
 
-Click its drop-down and choose **New message**, then name this one `sad mood`{:class="block3events"}.
+![The costume menu with duplicate selected.](images/duplicate-costume.png){:width="250px"}
 
 ## Step 4
 
-Show the sad tree when it receives the message.
+Use the **Select** tool to move one coloured spiral a small amount in happy tree2.
 
-```blocks3
-when I receive [sad mood v]
-+show
-```
+Keep the trunk where it is.
 
-## Now run your code
+![One spiral moved a small amount in happy tree2.](images/move-spiral.png){:width="450px"}
 
-Click the **Green Flag**, click on the tree, then click your `when I receive`{:class="block3events"} script in the code area to check that the sad tree appears.
+> [!TIP]
+>
+> If the whole drawing is selected, click **Ungroup** to select a smaller part of it.
 
-![The sad tree appears on the stage.](images/step_3.gif){:width="450px"}
+## Step 5
+
+Duplicate happy tree2, then make another small change.
+
+Repeat this until you have `6` costumes, each a little different from the one before it.
+
+![Six costumes in the costume list.](images/six-happy-costumes.png){:width="250px"}
+
+**Test:** Click each costume in turn. Check that the spirals move and the trunk stays still.

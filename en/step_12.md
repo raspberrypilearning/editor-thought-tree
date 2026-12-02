@@ -1,81 +1,50 @@
-## Choose a thought
+## End the happy thought
 
-A list holds the thoughts, and the code picks one of them at random.
-
-You're still working on the **speech sprite**.
-
-![speech sprite](images/speech-sprite.png){:width="100px"}
+The happy tree sends a message when its animation finishes, then hides itself.
 
 ## Step 1
 
-Open **Variables**, then click **Make a List**.
+Click on the **happy tree sprite**.
 
-![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Name the list `thoughts`{:class="block3variables"}.
+Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
 
-Select 'For all sprites', then click **OK**.
+Choose **New message** and name it `end of thought`{:class="block3events"}.
+
+```blocks3
+when I receive [happy mood v]
+show
+repeat (5)
+next costume
+wait (0.5) seconds
+end
+wait (1) seconds
+switch costume to (happy tree1 v)
++broadcast (end of thought v)
+```
 
 ## Step 3
 
-Click the **+** button on the list display to add three thoughts.
-
-Write your own, or use these ones.
-
-- It is okay to have a wobbly day.
-- Someone is glad you are here today.
-- Rest is part of growing too.
-
-![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}
-
-## Step 4
-
-Say the first thought in the list instead of Hello!.
+Hide the happy tree after the broadcast.
 
 ```blocks3
 when I receive [happy mood v]
 show
-say (item (1) of [thoughts v])
+repeat (5)
+next costume
+wait (0.5) seconds
+end
+wait (1) seconds
+switch costume to (happy tree1 v)
+broadcast (end of thought v)
++hide
 ```
-
-**Test:** Click the script in the code area.
-
-Check that the speech bubble shows your first thought.
-
-## Step 5
-
-Change the `1` to a random number between `1` and `3`.
-
-```blocks3
-when I receive [happy mood v]
-show
-say (item (pick random (1) to (3)) of [thoughts v])
-```
-
-## Step 6
-
-Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
-
-```blocks3
-when I receive [happy mood v]
-show
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v])
-```
-
-## Step 7
-
-Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click your script in the code area a few times to check that a different thought appears.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
 
-![Different thoughts appear in the speech bubble.](images/step_12.gif){:width="450px"}
-
-> [!TIP]
->
-> The list length is the number of thoughts in the list.
->
-> Using it here means you can add more thoughts without changing your code.
+![The happy tree disappears at the end of its animation.](images/step_12.gif){:width="450px"}

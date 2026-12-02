@@ -9,19 +9,18 @@ steps:
     completion:
       - engaged
   - title: Show the happy tree
-  - title: Show the sad tree
-  - title: Choose a number
-  - title: Choose the happy tree
-  - title: Choose the sad tree
-  - title: Change a happy costume
+  - title: Draw the happy costumes
   - title: Animate the happy tree
-  - title: Change a sad costume
+  - title: Choose a mood
+  - title: Show the sad tree
+  - title: Draw the sad costumes
   - title: Animate the sad tree
   - title: Add a speech sprite
-  - title: Choose a thought
-  - title: Finish the thought
+  - title: Add a list of thoughts
+  - title: Say a random thought
+  - title: End the happy thought
+  - title: End the sad thought
   - title: Show the original tree again
-  - title: Add thoughts to the sad mood
   - title: Choose a backdrop
     completion:
       - internal

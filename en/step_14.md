@@ -1,6 +1,6 @@
 ## Show the original tree again
 
-The original tree appears at the end, ready to be clicked again.
+The original tree comes back when the thought ends, ready to be clicked again.
 
 ## Step 1
 
@@ -21,6 +21,6 @@ Add this as a separate script.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that the original tree appears after the animation, ready to be clicked again.
+Click the **Green Flag** and click on the tree to check that the original tree comes back at the end, then click it again for another thought.
 
-![The original tree appears after the happy tree animation.](images/step_14.gif){:width="450px"}
+![The original tree comes back after the animation.](images/step_14.gif){:width="450px"}

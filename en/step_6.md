@@ -1,61 +1,31 @@
-## Choose the sad tree
+## Show the sad tree
 
-The number `2` sends the `sad mood`{:class="block3events"} message.
-
-You're still working on the **original tree sprite**.
-
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+The sad tree works like the happy tree, with a message of its own.
 
 ## Step 1
 
-Add a second empty `if then`{:class="block3control"} block below the first one.
+Click on the **sad tree sprite**.
 
-```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-if <(choose mood) = (1)> then
-broadcast (happy mood v)
-end
-+if <> then
-+end
-```
-
-> [!DEBUG]
->
-> Check that the second `if then`{:class="block3control"} block is below the first one.
->
-> It should not be inside it.
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Check whether `choose mood`{:class="block3variables"} is `2`.
+Hide the sad tree when the **Green Flag** is clicked.
 
 ```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-if <(choose mood) = (1)> then
-broadcast (happy mood v)
-end
-if <(choose mood) = (2)> then
-end
++when green flag clicked
++hide
 ```
 
 ## Step 3
 
-Broadcast `sad mood`{:class="block3events"} inside the second `if then`{:class="block3control"} block.
+Show the sad tree when it receives `sad mood`{:class="block3events"}.
+
+Add this as a separate script.
 
 ```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-if <(choose mood) = (1)> then
-broadcast (happy mood v)
-end
-if <(choose mood) = (2)> then
-+broadcast (sad mood v)
-end
++when I receive [sad mood v]
++show
 ```
 
 ## Step 4
@@ -64,6 +34,6 @@ Open **Variables** and untick `choose mood`{:class="block3variables"} to hide it
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that either the happy tree or the sad tree appears, then click the **Green Flag** again to try for the other one.
+Click the **Green Flag** and click on the tree until the sad tree appears in place of the original tree.
 
-![The happy tree appears, then the sad tree appears.](images/step_6.gif){:width="450px"}
+![The sad tree appears when the tree is clicked.](images/step_6.gif){:width="450px"}

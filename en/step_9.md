@@ -1,63 +1,59 @@
-## Change a sad costume
+## Add a speech sprite
 
-A second costume gives the sad tree something to animate with.
+A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
 
 ## Step 1
 
-Click on the **sad tree sprite**.
+Hover over **Choose a Sprite**, then click **Paint**.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
-
-Open the **Costumes** tab.
+![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
 
 ## Step 2
 
-Right-click sad mood and choose **duplicate**.
+Name the new sprite **speech**.
+
+Leave its costume empty.
+
+![speech sprite](images/speech-sprite.png){:width="100px"}
 
 ## Step 3
 
-Select sad mood2.
+Set the sprite's **x** position to `40` and its **y** position to `80`.
 
-Use the **Reshape** tool to select the blue trunk.
-
-![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
+![The sprite panel with x set to 40 and y set to 80.](images/speech-position.png){:width="250px"}
 
 ## Step 4
 
-Drag a point at the bottom of the trunk to make one root longer.
+Open the **Code** tab.
 
-Keep the top of the trunk where it is.
+Say a message for `3` seconds when the speech sprite receives `happy mood`{:class="block3events"}.
 
-![A root point dragged downwards.](images/longer-root.png){:width="450px"}
-
-> [!TIP]
->
-> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
+```blocks3
++when I receive [happy mood v]
++say [Hello!] for (3) seconds
+```
 
 ## Step 5
 
-Open the **Code** tab.
+Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
 
-Start the sad tree on sad mood.
-
-```blocks3
-when green flag clicked
-hide
-+switch costume to (sad mood v)
-```
+![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
 
 ## Step 6
 
-Switch to sad mood2 when the sad tree appears.
+Change the message in the copy to `sad mood`{:class="block3events"}.
 
 ```blocks3
-when I receive [sad mood v]
-show
-+switch costume to (sad mood2 v)
++when I receive [sad mood v]
++say [Hello!] for (3) seconds
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that it uses your changed costume.
+Click the **Green Flag** and click on the tree to check that a speech bubble says Hello! with either tree.
 
-![The sad tree appears using its second costume.](images/step_9.png){:width="450px"}
+![A speech bubble saying Hello! beside the tree.](images/step_9.gif){:width="450px"}
+
+> [!TIP]
+>
+> The sprite has an empty costume, so only its speech bubble is visible.

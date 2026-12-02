@@ -1,86 +1,60 @@
-## Animate the happy tree
+## Animate the sad tree
 
-More costumes make the happy tree move while it is on the stage.
-
-You're still working on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+The sad tree uses the same animation code as the happy tree.
 
 ## Step 1
 
-Open the **Costumes** tab and duplicate costume2.
+Click on the **happy tree sprite**.
+
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Make a small change to the new costume.
+Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
 
-Move or rotate another spiral, and keep the trunk where it is.
+This copies the whole script to that sprite.
+
+![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
 
 ## Step 3
 
-Repeat this until you have `6` costumes.
+Click on the **sad tree sprite** to find your copy.
 
-Make each costume a little different from the one before it.
-
-![Six costumes in the costume list.](images/six-happy-costumes.png){:width="250px"}
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 4
 
-Open the **Code** tab.
-
-Remove the `switch costume to`{:class="block3looks"} block from your `happy mood`{:class="block3events"} script.
-
-## Step 5
-
-Change costume five times, with a short wait each time.
+Change the message in the copied script to `sad mood`{:class="block3events"}, and the costume to sad mood1.
 
 ```blocks3
-when I receive [happy mood v]
-show
-+repeat (5)
-next costume
-wait (0.5) seconds
-+end
-```
-
-## Step 6
-
-Wait `1` second after the loop, then switch back to costume1.
-
-```blocks3
-when I receive [happy mood v]
+when I receive [sad mood v]
 show
 repeat (5)
 next costume
 wait (0.5) seconds
 end
-+wait (1) seconds
-+switch costume to (costume1 v)
+wait (1) seconds
+switch costume to (sad mood1 v)
 ```
 
-## Step 7
+## Step 5
 
-Add a `when I receive`{:class="block3events"} block to the code area, away from your other scripts.
-
-Click its drop-down and choose **New message**, then name this one `end of thought`{:class="block3events"}.
-
-## Step 8
-
-Hide the happy tree when it receives the message.
+Start the sad tree on sad mood1.
 
 ```blocks3
-when I receive [end of thought v]
-+hide
+when green flag clicked
+hide
++switch costume to (sad mood1 v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that it changes costume five times, waits, and shows costume1 again.
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
 
-![The happy tree changes through its six costumes.](images/step_8.gif){:width="450px"}
+![The sad tree's roots grow longer.](images/step_8.gif){:width="450px"}
 
 > [!TIP]
 >
-> There are six costumes.
+> Dragging a script onto a sprite in the sprite list copies it.
 >
-> Five changes take the animation from the first costume to the last one.
+> The copy keeps its blocks, so only the drop-down choices need changing.
