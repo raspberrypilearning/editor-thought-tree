@@ -10,20 +10,20 @@ Click on the **happy tree sprite**.
 
 ## Step 2
 
-Hide the happy tree.
-
-```blocks3
-+when green flag clicked
-+hide
-```
-
-## Step 3
-
 Show the happy tree when it receives `happy mood`{:class="block3events"}.
 
 ```blocks3
 +when I receive [happy mood v]
 +show
+```
+
+## Step 3
+
+Hide the happy tree when the **Green Flag** is clicked, so it is ready to appear again.
+
+```blocks3
++when green flag clicked
++hide
 ```
 
 ## Now run your code

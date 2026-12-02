@@ -10,20 +10,20 @@ Click on the **sad tree sprite**.
 
 ## Step 2
 
-Hide the sad tree when the **Green Flag** is clicked.
-
-```blocks3
-+when green flag clicked
-+hide
-```
-
-## Step 3
-
 Show the sad tree when it receives `sad mood`{:class="block3events"}.
 
 ```blocks3
 +when I receive [sad mood v]
 +show
+```
+
+## Step 3
+
+Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear again.
+
+```blocks3
++when green flag clicked
++hide
 ```
 
 ## Step 4
