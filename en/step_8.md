@@ -24,27 +24,15 @@ Click on the **sad tree sprite** to find your copy.
 
 ## Step 4
 
-Change the message in the copied script to `sad mood`{:class="block3events"}, and the costume to sad mood1.
+Change the message in the copied script to `sad mood`{:class="block3events"}.
 
 ```blocks3
 when I receive [sad mood v]
 show
-repeat (5)
+repeat (10)
 next costume
-wait (0.5) seconds
+wait (0.2) seconds
 end
-wait (1) seconds
-switch costume to (sad mood1 v)
-```
-
-## Step 5
-
-Start the sad tree on sad mood1.
-
-```blocks3
-when green flag clicked
-hide
-+switch costume to (sad mood1 v)
 ```
 
 ## Now run your code

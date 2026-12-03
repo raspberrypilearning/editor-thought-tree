@@ -17,12 +17,10 @@ Choose **New message** and name it `end of thought`{:class="block3events"}.
 ```blocks3
 when I receive [happy mood v]
 show
-repeat (5)
+repeat (10)
 next costume
-wait (0.5) seconds
+wait (0.2) seconds
 end
-wait (1) seconds
-switch costume to (happy tree1 v)
 +broadcast (end of thought v)
 ```
 
@@ -33,12 +31,10 @@ Hide the happy tree after the broadcast.
 ```blocks3
 when I receive [happy mood v]
 show
-repeat (5)
+repeat (10)
 next costume
-wait (0.5) seconds
+wait (0.2) seconds
 end
-wait (1) seconds
-switch costume to (happy tree1 v)
 broadcast (end of thought v)
 +hide
 ```

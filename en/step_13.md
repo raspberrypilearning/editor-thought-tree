@@ -15,12 +15,10 @@ Broadcast `end of thought`{:class="block3events"} at the end of your `sad mood`{
 ```blocks3
 when I receive [sad mood v]
 show
-repeat (5)
+repeat (10)
 next costume
-wait (0.5) seconds
+wait (0.2) seconds
 end
-wait (1) seconds
-switch costume to (sad mood1 v)
 +broadcast (end of thought v)
 ```
 
@@ -31,12 +29,10 @@ Hide the sad tree after the broadcast.
 ```blocks3
 when I receive [sad mood v]
 show
-repeat (5)
+repeat (10)
 next costume
-wait (0.5) seconds
+wait (0.2) seconds
 end
-wait (1) seconds
-switch costume to (sad mood1 v)
 broadcast (end of thought v)
 +hide
 ```
