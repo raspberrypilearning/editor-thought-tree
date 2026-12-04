@@ -14,25 +14,31 @@ Open **Variables**, then click **Make a List**.
 
 ## Step 2
 
-Name the list `thoughts`{:class="block3variables"}.
+Name the list `thoughts list`{:class="block3variables"}.
 
 Select 'For all sprites', then click **OK**.
 
+![The New List window with thoughts typed in.](images/thought-list.png){:width="250px"}
+
 ## Step 3
 
-Click the **+** button on the list display to add a thought.
+Click the **+** button on the list display.
+
+![The plus button at the bottom of the thoughts list.](images/plusthoguths-ringed.png){:width="250px"}
+
+## Step 4
+
+Type a thought in the space that appears.
 
 Write your own, or use this one.
 
 - It is okay to have a wobbly day.
 
-## Step 4
+![An empty space ready for the first thought.](images/addtextinlist.png){:width="450px"}
+
+## Step 5
 
 Add two more thoughts the same way.
 
 - Someone is glad you are here today.
 - Rest is part of growing too.
-
-**Test:** Check that your three thoughts appear in the `thoughts`{:class="block3variables"} list on the **Stage**.
-
-![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}

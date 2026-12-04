@@ -12,16 +12,16 @@ Change the `1` to a random number between `1` and `3`.
 
 ```blocks3
 when I receive [happy mood v]
-say (item (pick random (1) to (3)) of [thoughts v]) for (3) seconds
+say (item (pick random (1) to (3)) of [thoughts list v]) for (3) seconds
 ```
 
 ## Step 2
 
-Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
+Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts list`{:class="block3variables"}.
 
 ```blocks3
 when I receive [happy mood v]
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (3) seconds
 ```
 
 ## Step 3
@@ -30,18 +30,20 @@ Make the same change in your `sad mood`{:class="block3events"} script.
 
 ```blocks3
 when I receive [sad mood v]
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (3) seconds
 ```
 
 ## Step 4
 
-Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
+Open **Variables** and untick `thoughts list`{:class="block3variables"} to hide its display.
+
+![The thoughts checkbox unticked in the Variables palette.](images/tickthoughts.png){:width="250px"}
 
 ## Now run your code
 
 Click the **Green Flag** and click on the tree several times to check that a different thought appears with either tree.
 
-![Different thoughts appear with both trees.](images/step_17.gif){:width="450px"}
+![Different thoughts appear with both trees.](images/step_17.png){:width="450px"}
 
 > [!TIP]
 >

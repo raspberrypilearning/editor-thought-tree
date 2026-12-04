@@ -26,6 +26,12 @@ Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear a
 +hide
 ```
 
+## Step 4
+
+Open **Variables** and untick `choose mood`{:class="block3variables"} to hide its display, now that choosing a mood works.
+
+![The choose mood checkbox unticked in the Variables palette.](images/tickchosemood.png){:width="250px"}
+
 ## Now run your code
 
 Click the **Green Flag** and click on the tree until the sad tree appears in place of the tree.
