@@ -1,48 +1,37 @@
-## Animate the sad tree
+## Show the sad tree
 
-The sad tree uses the same animation code as the happy tree.
+The sad tree works like the happy tree, with a message of its own.
 
 ## Step 1
 
-Click on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
-## Step 2
-
-Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
-
-This copies the whole script to that sprite.
-
-![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
-
-## Step 3
-
-Click on the **sad tree sprite** to find your copy.
+Click on the **sad tree sprite**.
 
 ![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
-## Step 4
+## Step 2
 
-Change the message in the copied script to `sad mood`{:class="block3events"}.
+Show the sad tree when it receives `sad mood`{:class="block3events"}.
 
 ```blocks3
-when I receive [sad mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
++when I receive [sad mood v]
++show
 ```
+
+## Step 3
+
+Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear again.
+
+```blocks3
++when green flag clicked
++hide
+```
+
+## Step 4
+
+Open **Variables** and untick `choose mood`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
+Click the **Green Flag** and click on the tree until the sad tree appears in place of the tree.
 
-![The sad tree's roots grow longer.](images/step_9.gif){:width="450px"}
-
-> [!TIP]
->
-> Dragging a script onto a sprite in the sprite list copies it.
->
-> The copy keeps its blocks, so only the drop-down choices need changing.
+![The sad tree appears when the tree is clicked.](images/step_9.gif){:width="450px"}

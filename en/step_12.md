@@ -1,61 +1,44 @@
-## Say a random thought
+## End and hide sad animation
 
-The thoughts sprite picks one of your thoughts instead of saying Hello!.
-
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
-
-You're still working on the **thoughts sprite**.
+The sad tree ends its animation the same way.
 
 ## Step 1
 
-Say the first thought in the list instead of Hello!.
+Click on the **sad tree sprite**.
 
-```blocks3
-when I receive [happy mood v]
-say (item (1) of [thoughts v]) for (3) seconds
-```
-
-**Test:** Click the script in the code area. Check that the speech bubble shows your first thought.
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Change the `1` to a random number between `1` and `3`.
+Broadcast `end`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
 
 ```blocks3
-when I receive [happy mood v]
-say (item (pick random (1) to (3)) of [thoughts v]) for (3) seconds
+when I receive [sad mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
++broadcast (end v)
 ```
 
 ## Step 3
 
-Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
-
-```blocks3
-when I receive [happy mood v]
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
-```
-
-## Step 4
-
-Make the same change in your `sad mood`{:class="block3events"} script.
+Hide the sad tree after the broadcast.
 
 ```blocks3
 when I receive [sad mood v]
-say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
+broadcast (end v)
++hide
 ```
-
-## Step 5
-
-Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree several times to check that a different thought appears.
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that it disappears when its animation finishes.
 
-![Different thoughts appear in the speech bubble.](images/step_12.gif){:width="450px"}
-
-> [!TIP]
->
-> The list length is the number of thoughts in the list.
->
-> Using it here means you can add more thoughts without changing your code.
+![The sad tree disappears at the end of its animation.](images/step_12.gif){:width="450px"}

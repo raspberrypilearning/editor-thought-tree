@@ -1,43 +1,79 @@
-## Draw the sad costumes
+## Choose the mood
 
-Six costumes with longer roots give the sad tree its animation.
+TO DO!!!
+figure out when to add sad move and show to the sad move sptite - needs to happen before this step so that this step does somehting. 
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+Use the random number to decide which mood the tree is in.
 
-You're still working on the **sad tree sprite**.
+![tree sprite](images/tree-sprite.png){:width="100px"}
+
+You're still working on the **tree sprite**.
 
 ## Step 1
 
-Open the **Costumes** tab.
+Add two empty `if then`{:class="block3control"} blocks below `hide`{:class="block3looks"}.
+
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
++if <> then
++end
++if <> then
++end
+broadcast (happy mood v)
+```
 
 ## Step 2
 
-Right-click sad mood1 and choose **duplicate**.
+The first block checks whether `choose mood`{:class="block3variables"} is `1`, and the second checks `if`{:class="block3control"} it is equal to `2`.
+
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
+end
+if <(choose mood) = (2)> then
+end
+broadcast (happy mood v)
+```
 
 ## Step 3
 
-Use the **Reshape** tool to select the blue trunk in sad mood2.
+Move the `happy mood`{:class="block3events"} broadcast inside the firsts `if`{:class="block3control"} block.
 
-![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
++broadcast (happy mood v)
+end
+if <(choose mood) = (2)> then
+end
+```
 
 ## Step 4
 
-Drag a point at the bottom of the trunk to make one root longer.
+Make a second broadcast and add it to the other `if`{:class="block3control"} block. 
 
-Keep the top of the trunk where it is.
+Choose **New message** and name it `sad mood`{:class="block3events"}.
 
-![A root point dragged downwards.](images/longer-root.png){:width="450px"}
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
+broadcast (happy mood v)
+end
+if <(choose mood) = (2)> then
++broadcast (sad mood v)
+end
+```
 
-> [!TIP]
->
-> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
+## Now run your code
 
-## Step 5
+Click the **Green Flag** and click on the tree until `choose mood`{:class="block3variables"} is `1`, then check that the happy tree animates.
 
-Duplicate sad mood2, then make the roots a little longer again.
-
-Repeat this until you have `6` costumes.
-
-![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
-
-**Test:** Click each costume in turn. Check that the roots grow a little longer each time.
+![The variable shows 1 and the happy tree animates.](images/step_8.gif){:width="450px"}

@@ -1,4 +1,4 @@
-## Make the animation
+## Animate frames
 
 The happy tree swaps between its two costumes.
 

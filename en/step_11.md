@@ -1,38 +1,48 @@
-## Add a list of thoughts
+## Animate roots
 
-A list holds all the thoughts the tree can say.
-
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
-
-You're still working on the **thoughts sprite**.
+The sad tree uses the same animation code as the happy tree.
 
 ## Step 1
 
-Open **Variables**, then click **Make a List**.
+Click on the **happy tree sprite**.
 
-![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Name the list `thoughts`{:class="block3variables"}.
+Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
 
-Select 'For all sprites', then click **OK**.
+This copies the whole script to that sprite.
+
+![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
 
 ## Step 3
 
-Click the **+** button on the list display to add a thought.
+Click on the **sad tree sprite** to find your copy.
 
-Write your own, or use this one.
-
-- It is okay to have a wobbly day.
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 4
 
-Add two more thoughts the same way.
+Change the message in the copied script to `sad mood`{:class="block3events"}.
 
-- Someone is glad you are here today.
-- Rest is part of growing too.
+```blocks3
+when I receive [sad mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
+```
 
-**Test:** Check that your three thoughts appear in the `thoughts`{:class="block3variables"} list on the **Stage**.
+## Now run your code
 
-![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
+
+![The sad tree's roots grow longer.](images/step_11.gif){:width="450px"}
+
+> [!TIP]
+>
+> Dragging a script onto a sprite in the sprite list copies it.
+>
+> The copy keeps its blocks, so only the drop-down choices need changing.

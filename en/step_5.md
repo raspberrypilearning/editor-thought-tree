@@ -1,45 +1,46 @@
-## Mood variable
+## End animation
 
-Store random number that can be used to choose the tree's mood.
+The happy tree sends a message when its animation finishes, then hides itself.
 
 ## Step 1
 
-Click on the **original tree sprite**.
+Click on the **happy tree sprite**.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Open **Variables**, then click **Make a Variable**.
+Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
 
-![The Make a Variable button in Scratch.](images/make-a-variable.png){:width="250px"}
+Choose **New message** and name it `end`{:class="block3events"}.
+
+```blocks3
+when I receive [happy mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
++broadcast (end v)
+```
 
 ## Step 3
 
-Name the variable `choose mood`{:class="block3variables"}.
-
-Select 'For all sprites', then click **OK**.
-
-![Name variable button in Scratch.](images/choose-mood.png){:width="250px"}
-
-## Step 4
-
-Set `choose mood`{:class="block3variables"} to a random number between `1` and `2` when the tree is clicked.
+Hide the happy tree after the broadcast.
 
 ```blocks3
-when this sprite clicked
-+set [choose mood v] to (pick random (1) to (2))
-hide
-broadcast (happy mood v)
+when I receive [happy mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
+broadcast (end v)
++hide
 ```
-
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that `choose mood`{:class="block3variables"} is either `1` or `2`.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
 
-![The variable shows 1 and the happy tree animates.](images/step_5.gif){:width="450px"}
-
-> [!TIP]
->
-> A random number can be the same more than once. You might need to click a few times before seeing it change from `1` to `2`. 
+![The happy tree disappears at the end of its animation.](images/step_5.gif){:width="450px"}

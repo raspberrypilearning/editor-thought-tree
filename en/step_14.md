@@ -1,44 +1,28 @@
-## End the sad thought
+## Say something
 
-The sad tree ends its animation the same way.
+The thoughts sprite speaks when the happy tree appears.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
+
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Click on the **sad tree sprite**.
+Open the **Code** tab.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
 
 ## Step 2
 
-Broadcast `end of thought`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
+Say a message for `3` seconds when the thoughts sprite receives `happy mood`{:class="block3events"}.
 
 ```blocks3
-when I receive [sad mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-+broadcast (end of thought v)
-```
-
-## Step 3
-
-Hide the sad tree after the broadcast.
-
-```blocks3
-when I receive [sad mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-broadcast (end of thought v)
-+hide
++when I receive [happy mood v]
++say [Hello!] for (3) seconds
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that it disappears when its animation finishes.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that a speech bubble says Hello!.
 
-![The sad tree disappears at the end of its animation.](images/step_14.gif){:width="450px"}
+![A speech bubble saying Hello! beside the happy tree.](images/step_14.gif){:width="450px"}

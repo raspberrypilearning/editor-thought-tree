@@ -6,9 +6,9 @@ The starter project is open beside these instructions, with three tree sprites r
 
 ## Step 1
 
-Click on the **original tree sprite**.
+Click on the **tree sprite**.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+![tree sprite](images/tree-sprite.png){:width="100px"}
 
 ## Step 2
 

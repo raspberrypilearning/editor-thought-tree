@@ -1,27 +1,20 @@
-## Choose a backdrop
+## Say a thought
 
-A backdrop sets the scene behind the tree.
+The thoughts sprite reads a thought from your list instead of saying Hello!.
 
-## Step 1
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
-Click on the **Stage**.
+You're still working on the **thoughts sprite**.
 
-![stage](images/stage-sprite.png){:width="100px"}
+Say the first thought in the list instead of Hello!.
 
-## Step 2
-
-Click **Choose a Backdrop**.
-
-![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
-
-## Step 3
-
-Choose a backdrop from the library.
-
-![The backdrop library.](images/backdrop-list.png){:width="450px"}
+```blocks3
+when I receive [happy mood v]
+say (item (1) of [thoughts v]) for (3) seconds
+```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that the speech bubble shows your first thought.
 
-![The finished project with a backdrop behind the tree.](images/step_16.png){:width="450px"}
+![The first thought appears in the speech bubble.](images/step_16.gif){:width="450px"}

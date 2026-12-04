@@ -1,4 +1,4 @@
-## Animate frames
+## Make frames
 
 Make animation frames with two costumes.
 

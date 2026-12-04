@@ -1,24 +1,38 @@
-## Show the original tree again
+## Make thoughts list
 
-The original tree comes back when the thought ends, ready to be clicked again.
+A list holds all the thoughts the tree can say.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
+
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Click on the **original tree sprite**.
+Open **Variables**, then click **Make a List**.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
 
 ## Step 2
 
-Show this sprite when it receives `end of thought`{:class="block3events"}.
+Name the list `thoughts`{:class="block3variables"}.
 
-```blocks3
-+when I receive [end of thought v]
-+show
-```
+Select 'For all sprites', then click **OK**.
 
-## Now run your code
+## Step 3
 
-Click the **Green Flag** and click on the tree to check that the original tree comes back at the end, then click it again for another thought.
+Click the **+** button on the list display to add a thought.
 
-![The original tree comes back after the animation.](images/step_15.gif){:width="450px"}
+Write your own, or use this one.
+
+- It is okay to have a wobbly day.
+
+## Step 4
+
+Add two more thoughts the same way.
+
+- Someone is glad you are here today.
+- Rest is part of growing too.
+
+**Test:** Check that your three thoughts appear in the `thoughts`{:class="block3variables"} list on the **Stage**.
+
+![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}

@@ -1,59 +1,43 @@
-## Add a thoughts sprite
+## Paint root frames
 
-A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
+Six costumes with longer roots give the sad tree its animation.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+
+You're still working on the **sad tree sprite**.
 
 ## Step 1
 
-Hover over **Choose a Sprite**, then click **Paint**.
-
-![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
+Open the **Costumes** tab.
 
 ## Step 2
 
-Name the new sprite **thoughts**.
-
-Leave its costume empty.
-
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
+Right-click sad mood1 and choose **duplicate**.
 
 ## Step 3
 
-Set the sprite's **x** position to `40` and its **y** position to `80`.
+Use the **Reshape** tool to select the blue trunk in sad mood2.
 
-![The sprite panel with x set to 40 and y set to 80.](images/thought-position.png){:width="250px"}
+![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
 
 ## Step 4
 
-Open the **Code** tab.
+Drag a point at the bottom of the trunk to make one root longer.
 
-Say a message for `3` seconds when the thoughts sprite receives `happy mood`{:class="block3events"}.
+Keep the top of the trunk where it is.
 
-```blocks3
-+when I receive [happy mood v]
-+say [Hello!] for (3) seconds
-```
-
-## Step 5
-
-Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
-
-![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
-
-## Step 6
-
-Change the message in the copy to `sad mood`{:class="block3events"}.
-
-```blocks3
-+when I receive [sad mood v]
-+say [Hello!] for (3) seconds
-```
-
-## Now run your code
-
-Click the **Green Flag** and click on the tree to check that a speech bubble says Hello! with either tree.
-
-![A speech bubble saying Hello! beside the tree.](images/step_10.gif){:width="450px"}
+![A root point dragged downwards.](images/longer-root.png){:width="450px"}
 
 > [!TIP]
 >
-> The sprite has an empty costume, so only its speech bubble is visible.
+> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
+
+## Step 5
+
+Duplicate sad mood2, then make the roots a little longer again.
+
+Repeat this until you have `6` costumes.
+
+![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
+
+**Test:** Click each costume in turn. Check that the roots grow a little longer each time.

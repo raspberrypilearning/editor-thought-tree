@@ -1,46 +1,29 @@
-## End the happy thought
+## Make thought sprite
 
-The happy tree sends a message when its animation finishes, then hides itself.
+A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
 
 ## Step 1
 
-Click on the **happy tree sprite**.
+Hover over **Choose a Sprite**, then click **Paint**.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
 
 ## Step 2
 
-Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
+Name the new sprite **thoughts**.
 
-Choose **New message** and name it `end of thought`{:class="block3events"}.
+Leave its costume empty.
 
-```blocks3
-when I receive [happy mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-+broadcast (end of thought v)
-```
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
 ## Step 3
 
-Hide the happy tree after the broadcast.
+Set the sprite's **x** position to `40` and its **y** position to `80`.
 
-```blocks3
-when I receive [happy mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-broadcast (end of thought v)
-+hide
-```
+![The sprite panel with x set to 40 and y set to 80.](images/thought-position.png){:width="250px"}
 
-## Now run your code
+**Test:** Check that **thoughts** is in the sprite list, and that nothing new appears on the **Stage**.
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
-
-![The happy tree disappears at the end of its animation.](images/step_13.gif){:width="450px"}
+> [!TIP]
+>
+> The sprite has an empty costume, so only its speech bubble will be visible.

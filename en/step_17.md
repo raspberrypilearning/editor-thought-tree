@@ -1,19 +1,56 @@
-## Challenges
+## Make the random thought
 
-Make the thought tree your own.
+A random number picks which thought the tree says.
 
-## Write more thoughts
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
-Add more thoughts to your list.
+You're still working on the **thoughts sprite**.
 
-Try a sentence that reads differently with each tree.
+## Step 1
 
-## Add a third tree
+Change the `1` to a random number between `1` and `3`.
 
-Draw another tree with its own costumes.
+```blocks3
+when I receive [happy mood v]
+say (item (pick random (1) to (3)) of [thoughts v]) for (3) seconds
+```
 
-Give it a new message, and add it to the random choice.
+## Step 2
 
-## Add sound
+Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
 
-Choose a sound for each tree, and play it when that tree appears.
+```blocks3
+when I receive [happy mood v]
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+```
+
+## Step 3
+
+Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
+
+![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
+
+## Step 4
+
+Change the message in the copy to `sad mood`{:class="block3events"}.
+
+```blocks3
++when I receive [sad mood v]
++say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+```
+
+## Step 5
+
+Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
+
+## Now run your code
+
+Click the **Green Flag** and click on the tree several times to check that a different thought appears with either tree.
+
+![Different thoughts appear with both trees.](images/step_17.gif){:width="450px"}
+
+> [!TIP]
+>
+> The list length is the number of thoughts in the list.
+>
+> Using it here means you can add more thoughts without changing your code.
