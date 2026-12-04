@@ -27,7 +27,7 @@ wait (0.2) seconds
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that the happy tree swaps between its costumes.
+Click on the tree to check that the happy tree animates.
 
 ![The happy tree swaps between its two costumes.](images/step_4.gif){:width="450px"}
 
