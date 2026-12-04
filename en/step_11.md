@@ -1,38 +1,28 @@
 ## Animate roots
 
-The sad tree uses the same animation code as the happy tree.
-
-## Step 1
-
-Click on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
-## Step 2
-
-Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
-
-This copies the whole script to that sprite.
-
-![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
-
-## Step 3
-
-Click on the **sad tree sprite** to find your copy.
+The sad tree changes through its costumes in the same way as the happy tree.
 
 ![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
-## Step 4
+You're still working on the **sad tree sprite**.
 
-Change the message in the copied script to `sad mood`{:class="block3events"}.
+## Step 1
+
+Open the **Code** tab.
+
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 2
+
+Change costume `5` times, with a short wait each time.
 
 ```blocks3
 when I receive [sad mood v]
 show
-repeat (10)
++repeat (5)
 next costume
 wait (0.2) seconds
-end
++end
 ```
 
 ## Now run your code
@@ -40,9 +30,3 @@ end
 Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
 
 ![The sad tree's roots grow longer.](images/step_11.gif){:width="450px"}
-
-> [!TIP]
->
-> Dragging a script onto a sprite in the sprite list copies it.
->
-> The copy keeps its blocks, so only the drop-down choices need changing.

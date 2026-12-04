@@ -1,6 +1,6 @@
 ## Paint root frames
 
-Six costumes with longer roots give the sad tree its animation.
+Costumes with longer roots give the sad tree its animation.
 
 ![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
@@ -14,30 +14,30 @@ Open the **Costumes** tab.
 
 Right-click sad mood1 and choose **duplicate**.
 
+![Duplicating the sad mood1 costume.](images/duplicate-sadtree.gif){:width="450px"}
+
 ## Step 3
 
-Use the **Reshape** tool to select the blue trunk in sad mood2.
+Select the blue colour of the tree.
 
-![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
+![The blue colour of the tree selected.](images/select-blue.gif){:width="450px"}
 
 ## Step 4
 
-Drag a point at the bottom of the trunk to make one root longer.
+Use the **Brush** tool to draw small roots.
 
-Keep the top of the trunk where it is.
-
-![A root point dragged downwards.](images/longer-root.png){:width="450px"}
+![Small roots drawn with the Brush tool.](images/draw-roots.gif){:width="450px"}
 
 > [!TIP]
 >
-> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
+> Use the zoom buttons at the bottom right of the paint editor to work close up on the roots.
+>
+> ![The zoom buttons in the paint editor.](images/zoomtool.png){:width="250px"}
 
 ## Step 5
 
 Duplicate sad mood2, then make the roots a little longer again.
 
-Repeat this until you have `6` costumes.
+Repeat this until you are happy with the animation. The example has `5` costumes.
 
-![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
-
-**Test:** Click each costume in turn. Check that the roots grow a little longer each time.
+![Five costumes in the costume list.](images/5sadmoodcotumes.png){:width="250px"}

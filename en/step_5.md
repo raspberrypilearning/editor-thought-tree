@@ -1,28 +1,14 @@
 ## End animation
 
-The happy tree sends a message when its animation finishes, then hides itself.
-
-## Step 1
-
-Click on the **happy tree sprite**.
+The happy tree sends a message when the animation finishes, then hides.
 
 ![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
-## Step 2
+You're still working on the **happy tree sprite**.
 
-Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
+## Step 1
 
-Choose **New message** and name it `end`{:class="block3events"}.
-
-```blocks3
-when I receive [happy mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-+broadcast (end v)
-```
+Make a new boadrt cast and name it end
 
 ## Step 3
 
@@ -35,12 +21,12 @@ repeat (10)
 next costume
 wait (0.2) seconds
 end
-broadcast (end v)
++broadcast (end v)
 +hide
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when the animation finishes.
 
 ![The happy tree disappears at the end of its animation.](images/step_5.gif){:width="450px"}

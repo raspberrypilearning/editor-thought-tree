@@ -1,8 +1,5 @@
 ## Choose the mood
 
-TO DO!!!
-figure out when to add sad move and show to the sad move sptite - needs to happen before this step so that this step does somehting. 
-
 Use the random number to decide which mood the tree is in.
 
 ![tree sprite](images/tree-sprite.png){:width="100px"}
@@ -56,9 +53,15 @@ end
 
 ## Step 4
 
-Make a second broadcast and add it to the other `if`{:class="block3control"} block. 
+Add a `broadcast`{:class="block3events"} block to the code area.
 
-Choose **New message** and name it `sad mood`{:class="block3events"}.
+Click its drop-down, choose **New message** and name it `sad mood`{:class="block3events"}.
+
+![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
+
+## Step 5
+
+Drag the new broadcast inside the second `if then`{:class="block3control"} block.
 
 ```blocks3
 when this sprite clicked
@@ -74,6 +77,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until `choose mood`{:class="block3variables"} is `1`, then check that the happy tree animates.
+Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is `1` the happy tree animates, and when it is `2` the stage is blank.
 
 ![The variable shows 1 and the happy tree animates.](images/step_8.gif){:width="450px"}

@@ -26,20 +26,14 @@ say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3)
 
 ## Step 3
 
-Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
-
-![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
-
-## Step 4
-
-Change the message in the copy to `sad mood`{:class="block3events"}.
+Make the same change in your `sad mood`{:class="block3events"} script.
 
 ```blocks3
-+when I receive [sad mood v]
-+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+when I receive [sad mood v]
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
 ```
 
-## Step 5
+## Step 4
 
 Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
 

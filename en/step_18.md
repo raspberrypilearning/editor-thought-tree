@@ -1,27 +1,28 @@
-## Choose a backdrop
+## Move the speech bubble
 
-A backdrop sets the scene behind the tree.
+The bubble covers the tree, so move the thoughts sprite out of the way.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
+
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Click on the **Stage**.
+Put the sprite in place when the **Green Flag** is clicked.
 
-![stage](images/stage-sprite.png){:width="100px"}
+Type `40` in the **x** space and `80` in the **y** space.
+
+```blocks3
++when green flag clicked
++go to x: (40) y: (80)
+```
 
 ## Step 2
 
-Click **Choose a Backdrop**.
-
-![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
-
-## Step 3
-
-Choose a backdrop from the library.
-
-![The backdrop library.](images/backdrop-list.png){:width="450px"}
+Try other numbers until the bubble sits where you want it.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
+Click the **Green Flag** and click on the tree to check that the thought appears beside the tree instead of over it.
 
-![The finished project with a backdrop behind the tree.](images/step_18.png){:width="450px"}
+![The thought appears beside the tree.](images/step_18.gif){:width="450px"}

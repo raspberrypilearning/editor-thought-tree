@@ -19,11 +19,12 @@ steps:
   - title: Paint root frames
   - title: Animate roots
   - title: End and hide sad animation
-  - title: Make thought sprite
+  - title: Make a thought sprite
   - title: Say something
   - title: Make thoughts list
   - title: Say a thought
   - title: Make the random thought
+  - title: Move the speech bubble
   - title: Choose a backdrop
     completion:
       - internal

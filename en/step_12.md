@@ -2,40 +2,26 @@
 
 The sad tree ends its animation the same way.
 
-## Step 1
-
-Click on the **sad tree sprite**.
-
 ![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
-## Step 2
+You're still working on the **sad tree sprite**.
 
-Broadcast `end`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
+Broadcast `end`{:class="block3events"} and then hide the sprite.
 
 ```blocks3
 when I receive [sad mood v]
 show
 repeat (10)
 next costume
-wait (0.2) seconds
+wait (0.4) seconds
 end
 +broadcast (end v)
-```
-
-## Step 3
-
-Hide the sad tree after the broadcast.
-
-```blocks3
-when I receive [sad mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-broadcast (end v)
 +hide
 ```
+
+> [!TIP]
+>
+> Change the number in the `wait`{:class="block3control"} block to make the animation faster or slower.
 
 ## Now run your code
 
