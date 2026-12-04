@@ -24,7 +24,6 @@ steps:
   - title: Make thoughts list
   - title: Say a thought
   - title: Make the random thought
-  - title: Move the speech bubble
   - title: Choose a backdrop
     completion:
       - internal
