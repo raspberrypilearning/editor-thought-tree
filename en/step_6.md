@@ -1,25 +1,79 @@
-## Animate frames
+## Choose the mood
 
-Make animation frames with two costumes.
+TO DO!!!
+figure out when to add sad move and show to the sad move sptite - needs to happen before this step so that this step does somehting. 
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+Use the random number to decide which mood the tree is in.
 
-You're still working on the **happy tree sprite**.
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+
+You're still working on the **original tree sprite**.
 
 ## Step 1
 
-Open the **Costumes** tab.
+Add two empty `if then`{:class="block3control"} blocks below `hide`{:class="block3looks"}.
 
-![The Costumes tab in Scratch.](images/costumes-tab.png){:width="450px"}
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
++if <> then
++end
++if <> then
++end
+broadcast (happy mood v)
+```
 
 ## Step 2
 
-Right-click **happy tree1** and choose **duplicate**.
+The first block checks whether `choose mood`{:class="block3variables"} is `1`, and the second checks `if`{:class="block3control"} it is equal to `2`.
 
-![Duplicating the happy tree1 costume.](images/duplicate-costume.gif){:width="450px"}
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
+end
+if <(choose mood) = (2)> then
+end
+broadcast (happy mood v)
+```
 
 ## Step 3
 
-Use the **Select** tool to move all the spiral a small amount in the new costume.
+Move the `happy mood`{:class="block3events"} broadcast inside the firsts `if`{:class="block3control"} block.
 
-![Moving one spiral a small amount in happy tree2.](images/move-spiral.gif){:width="450px"}
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
++broadcast (happy mood v)
+end
+if <(choose mood) = (2)> then
+end
+```
+
+## Step 4
+
+Make a second broadcast and add it to the other `if`{:class="block3control"} block. 
+
+Choose **New message** and name it `sad mood`{:class="block3events"}.
+
+```blocks3
+when this sprite clicked
+set [choose mood v] to (pick random (1) to (2))
+hide
+if <(choose mood) = (1)> then
+broadcast (happy mood v)
+end
+if <(choose mood) = (2)> then
++broadcast (sad mood v)
+end
+```
+
+## Now run your code
+
+Click the **Green Flag** and click on the tree until `choose mood`{:class="block3variables"} is `1`, then check that the happy tree animates.
+
+![The variable shows 1 and the happy tree animates.](images/step_6.gif){:width="450px"}
