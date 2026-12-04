@@ -1,27 +1,24 @@
-## Choose a backdrop
+## Show the original tree again
 
-A backdrop sets the scene behind the tree.
+The original tree comes back when the thought ends, ready to be clicked again.
 
 ## Step 1
 
-Click on the **Stage**.
+Click on the **original tree sprite**.
 
-![stage](images/stage-sprite.png){:width="100px"}
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Click **Choose a Backdrop**.
+Show this sprite when it receives `end of thought`{:class="block3events"}.
 
-![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
-
-## Step 3
-
-Choose a backdrop from the library.
-
-![The backdrop library.](images/backdrop-list.png){:width="450px"}
+```blocks3
++when I receive [end of thought v]
++show
+```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
+Click the **Green Flag** and click on the tree to check that the original tree comes back at the end, then click it again for another thought.
 
-![The finished project with a backdrop behind the tree.](images/step_15.png){:width="450px"}
+![The original tree comes back after the animation.](images/step_15.gif){:width="450px"}

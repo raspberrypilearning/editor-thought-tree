@@ -1,24 +1,44 @@
-## Show the original tree again
+## End the sad thought
 
-The original tree comes back when the thought ends, ready to be clicked again.
+The sad tree ends its animation the same way.
 
 ## Step 1
 
-Click on the **original tree sprite**.
+Click on the **sad tree sprite**.
 
-![original tree sprite](images/original-tree-sprite.png){:width="100px"}
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Show this sprite when it receives `end of thought`{:class="block3events"}.
+Broadcast `end of thought`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
 
 ```blocks3
-+when I receive [end of thought v]
-+show
+when I receive [sad mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
++broadcast (end of thought v)
+```
+
+## Step 3
+
+Hide the sad tree after the broadcast.
+
+```blocks3
+when I receive [sad mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
+broadcast (end of thought v)
++hide
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that the original tree comes back at the end, then click it again for another thought.
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that it disappears when its animation finishes.
 
-![The original tree comes back after the animation.](images/step_14.gif){:width="450px"}
+![The sad tree disappears at the end of its animation.](images/step_14.gif){:width="450px"}

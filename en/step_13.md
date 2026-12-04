@@ -1,19 +1,21 @@
-## End the sad thought
+## End the happy thought
 
-The sad tree ends its animation the same way.
+The happy tree sends a message when its animation finishes, then hides itself.
 
 ## Step 1
 
-Click on the **sad tree sprite**.
+Click on the **happy tree sprite**.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Broadcast `end of thought`{:class="block3events"} at the end of your `sad mood`{:class="block3events"} script.
+Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
+
+Choose **New message** and name it `end of thought`{:class="block3events"}.
 
 ```blocks3
-when I receive [sad mood v]
+when I receive [happy mood v]
 show
 repeat (10)
 next costume
@@ -24,10 +26,10 @@ end
 
 ## Step 3
 
-Hide the sad tree after the broadcast.
+Hide the happy tree after the broadcast.
 
 ```blocks3
-when I receive [sad mood v]
+when I receive [happy mood v]
 show
 repeat (10)
 next costume
@@ -39,6 +41,6 @@ broadcast (end of thought v)
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that it disappears when its animation finishes.
+Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
 
-![The sad tree disappears at the end of its animation.](images/step_13.gif){:width="450px"}
+![The happy tree disappears at the end of its animation.](images/step_13.gif){:width="450px"}

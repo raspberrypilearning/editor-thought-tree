@@ -11,7 +11,8 @@ steps:
   - title: Show the happy tree
   - title: Animate frames
   - title: Make the animation
-  - title: Choose a mood
+  - title: Mood variable
+  - title: Choose the mood
   - title: Show the sad tree
   - title: Draw the sad costumes
   - title: Animate the sad tree

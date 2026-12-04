@@ -1,43 +1,37 @@
-## Draw the sad costumes
+## Show the sad tree
 
-Six costumes with longer roots give the sad tree its animation.
-
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
-
-You're still working on the **sad tree sprite**.
+The sad tree works like the happy tree, with a message of its own.
 
 ## Step 1
 
-Open the **Costumes** tab.
+Click on the **sad tree sprite**.
+
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Right-click sad mood1 and choose **duplicate**.
+Show the sad tree when it receives `sad mood`{:class="block3events"}.
+
+```blocks3
++when I receive [sad mood v]
++show
+```
 
 ## Step 3
 
-Use the **Reshape** tool to select the blue trunk in sad mood2.
+Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear again.
 
-![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
+```blocks3
++when green flag clicked
++hide
+```
 
 ## Step 4
 
-Drag a point at the bottom of the trunk to make one root longer.
+Open **Variables** and untick `choose mood`{:class="block3variables"} to hide its display.
 
-Keep the top of the trunk where it is.
+## Now run your code
 
-![A root point dragged downwards.](images/longer-root.png){:width="450px"}
+Click the **Green Flag** and click on the tree until the sad tree appears in place of the original tree.
 
-> [!TIP]
->
-> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
-
-## Step 5
-
-Duplicate sad mood2, then make the roots a little longer again.
-
-Repeat this until you have `6` costumes.
-
-![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
-
-**Test:** Click each costume in turn. Check that the roots grow a little longer each time.
+![The sad tree appears when the tree is clicked.](images/step_7.gif){:width="450px"}

@@ -1,46 +1,61 @@
-## End the happy thought
+## Say a random thought
 
-The happy tree sends a message when its animation finishes, then hides itself.
+The thoughts sprite picks one of your thoughts instead of saying Hello!.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
+
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Click on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
-## Step 2
-
-Add a `broadcast`{:class="block3events"} block at the end of your `happy mood`{:class="block3events"} script.
-
-Choose **New message** and name it `end of thought`{:class="block3events"}.
+Say the first thought in the list instead of Hello!.
 
 ```blocks3
 when I receive [happy mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-+broadcast (end of thought v)
+say (item (1) of [thoughts v]) for (3) seconds
+```
+
+**Test:** Click the script in the code area. Check that the speech bubble shows your first thought.
+
+## Step 2
+
+Change the `1` to a random number between `1` and `3`.
+
+```blocks3
+when I receive [happy mood v]
+say (item (pick random (1) to (3)) of [thoughts v]) for (3) seconds
 ```
 
 ## Step 3
 
-Hide the happy tree after the broadcast.
+Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts`{:class="block3variables"}.
 
 ```blocks3
 when I receive [happy mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-broadcast (end of thought v)
-+hide
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
 ```
+
+## Step 4
+
+Make the same change in your `sad mood`{:class="block3events"} script.
+
+```blocks3
+when I receive [sad mood v]
+say (item (pick random (1) to (length of [thoughts v])) of [thoughts v]) for (3) seconds
+```
+
+## Step 5
+
+Open **Variables** and untick `thoughts`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the happy tree appears, then check that it disappears when its animation finishes.
+Click the **Green Flag** and click on the tree several times to check that a different thought appears.
 
-![The happy tree disappears at the end of its animation.](images/step_12.gif){:width="450px"}
+![Different thoughts appear in the speech bubble.](images/step_12.gif){:width="450px"}
+
+> [!TIP]
+>
+> The list length is the number of thoughts in the list.
+>
+> Using it here means you can add more thoughts without changing your code.

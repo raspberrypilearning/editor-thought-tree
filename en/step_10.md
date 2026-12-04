@@ -1,38 +1,59 @@
-## Add a list of thoughts
+## Add a thoughts sprite
 
-A list holds all the thoughts the tree can say.
-
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
-
-You're still working on the **thoughts sprite**.
+A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
 
 ## Step 1
 
-Open **Variables**, then click **Make a List**.
+Hover over **Choose a Sprite**, then click **Paint**.
 
-![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
+![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
 
 ## Step 2
 
-Name the list `thoughts`{:class="block3variables"}.
+Name the new sprite **thoughts**.
 
-Select 'For all sprites', then click **OK**.
+Leave its costume empty.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
 ## Step 3
 
-Click the **+** button on the list display to add a thought.
+Set the sprite's **x** position to `40` and its **y** position to `80`.
 
-Write your own, or use this one.
-
-- It is okay to have a wobbly day.
+![The sprite panel with x set to 40 and y set to 80.](images/thought-position.png){:width="250px"}
 
 ## Step 4
 
-Add two more thoughts the same way.
+Open the **Code** tab.
 
-- Someone is glad you are here today.
-- Rest is part of growing too.
+Say a message for `3` seconds when the thoughts sprite receives `happy mood`{:class="block3events"}.
 
-**Test:** Check that your three thoughts appear in the `thoughts`{:class="block3variables"} list on the **Stage**.
+```blocks3
++when I receive [happy mood v]
++say [Hello!] for (3) seconds
+```
 
-![The thoughts list on the stage with three thoughts in it.](images/thoughts-list.png){:width="250px"}
+## Step 5
+
+Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
+
+![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
+
+## Step 6
+
+Change the message in the copy to `sad mood`{:class="block3events"}.
+
+```blocks3
++when I receive [sad mood v]
++say [Hello!] for (3) seconds
+```
+
+## Now run your code
+
+Click the **Green Flag** and click on the tree to check that a speech bubble says Hello! with either tree.
+
+![A speech bubble saying Hello! beside the tree.](images/step_10.gif){:width="450px"}
+
+> [!TIP]
+>
+> The sprite has an empty costume, so only its speech bubble is visible.

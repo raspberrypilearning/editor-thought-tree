@@ -1,59 +1,48 @@
-## Add a thoughts sprite
+## Animate the sad tree
 
-A separate sprite holds the speech bubble, so the words stay still while the tree changes costume.
+The sad tree uses the same animation code as the happy tree.
 
 ## Step 1
 
-Hover over **Choose a Sprite**, then click **Paint**.
+Click on the **happy tree sprite**.
 
-![The Choose a Sprite menu with Paint selected.](images/sprite-paint.png){:width="250px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Name the new sprite **thoughts**.
+Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
 
-Leave its costume empty.
+This copies the whole script to that sprite.
 
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
+![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
 
 ## Step 3
 
-Set the sprite's **x** position to `40` and its **y** position to `80`.
+Click on the **sad tree sprite** to find your copy.
 
-![The sprite panel with x set to 40 and y set to 80.](images/thought-position.png){:width="250px"}
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 4
 
-Open the **Code** tab.
-
-Say a message for `3` seconds when the thoughts sprite receives `happy mood`{:class="block3events"}.
+Change the message in the copied script to `sad mood`{:class="block3events"}.
 
 ```blocks3
-+when I receive [happy mood v]
-+say [Hello!] for (3) seconds
-```
-
-## Step 5
-
-Right-click the `when I receive`{:class="block3events"} block and choose **duplicate**, then click in the code area to drop the copy.
-
-![The block menu with duplicate selected.](images/duplicate-script.png){:width="250px"}
-
-## Step 6
-
-Change the message in the copy to `sad mood`{:class="block3events"}.
-
-```blocks3
-+when I receive [sad mood v]
-+say [Hello!] for (3) seconds
+when I receive [sad mood v]
+show
+repeat (10)
+next costume
+wait (0.2) seconds
+end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that a speech bubble says Hello! with either tree.
+Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
 
-![A speech bubble saying Hello! beside the tree.](images/step_9.gif){:width="450px"}
+![The sad tree's roots grow longer.](images/step_9.gif){:width="450px"}
 
 > [!TIP]
 >
-> The sprite has an empty costume, so only its speech bubble is visible.
+> Dragging a script onto a sprite in the sprite list copies it.
+>
+> The copy keeps its blocks, so only the drop-down choices need changing.

@@ -1,48 +1,43 @@
-## Animate the sad tree
+## Draw the sad costumes
 
-The sad tree uses the same animation code as the happy tree.
-
-## Step 1
-
-Click on the **happy tree sprite**.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
-## Step 2
-
-Drag the `when I receive`{:class="block3events"} script from the code area onto the **sad tree** in the sprite list.
-
-This copies the whole script to that sprite.
-
-![A script dragged onto the sad tree in the sprite list.](images/drag-to-sprite.png){:width="450px"}
-
-## Step 3
-
-Click on the **sad tree sprite** to find your copy.
+Six costumes with longer roots give the sad tree its animation.
 
 ![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
+You're still working on the **sad tree sprite**.
+
+## Step 1
+
+Open the **Costumes** tab.
+
+## Step 2
+
+Right-click sad mood1 and choose **duplicate**.
+
+## Step 3
+
+Use the **Reshape** tool to select the blue trunk in sad mood2.
+
+![The Reshape tool with the trunk selected.](images/reshape-tool.png){:width="450px"}
+
 ## Step 4
 
-Change the message in the copied script to `sad mood`{:class="block3events"}.
+Drag a point at the bottom of the trunk to make one root longer.
 
-```blocks3
-when I receive [sad mood v]
-show
-repeat (10)
-next costume
-wait (0.2) seconds
-end
-```
+Keep the top of the trunk where it is.
 
-## Now run your code
-
-Click the **Green Flag** and click on the tree until the sad tree appears, then check that its roots grow.
-
-![The sad tree's roots grow longer.](images/step_8.gif){:width="450px"}
+![A root point dragged downwards.](images/longer-root.png){:width="450px"}
 
 > [!TIP]
 >
-> Dragging a script onto a sprite in the sprite list copies it.
->
-> The copy keeps its blocks, so only the drop-down choices need changing.
+> If you cannot select the trunk on its own, use **Select** and **Ungroup** first.
+
+## Step 5
+
+Duplicate sad mood2, then make the roots a little longer again.
+
+Repeat this until you have `6` costumes.
+
+![Six costumes in the costume list.](images/six-sad-costumes.png){:width="250px"}
+
+**Test:** Click each costume in turn. Check that the roots grow a little longer each time.
