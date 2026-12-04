@@ -1,33 +1,45 @@
-## Show the happy tree
+## Mood variable
 
-The happy tree stays hidden until it receives the `happy mood`{:class="block3events"} message.
+Store random number that can be used to choose the tree's mood.
 
 ## Step 1
 
-Click on the **happy tree sprite**.
+Click on the **original tree sprite**.
 
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+![original tree sprite](images/original-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Show the happy tree when it receives `happy mood`{:class="block3events"}.
+Open **Variables**, then click **Make a Variable**.
 
-```blocks3
-+when I receive [happy mood v]
-+show
-```
+![The Make a Variable button in Scratch.](images/make-a-variable.png){:width="250px"}
 
 ## Step 3
 
-Hide the happy tree when the **Green Flag** is clicked, so it is ready to appear again.
+Name the variable `choose mood`{:class="block3variables"}.
+
+Select 'For all sprites', then click **OK**.
+
+![Name variable button in Scratch.](images/choose-mood.png){:width="250px"}
+
+## Step 4
+
+Set `choose mood`{:class="block3variables"} to a random number between `1` and `2` when the tree is clicked.
 
 ```blocks3
-+when green flag clicked
-+hide
+when this sprite clicked
++set [choose mood v] to (pick random (1) to (2))
+hide
+broadcast (happy mood v)
 ```
+
 
 ## Now run your code
 
-Click on the tree to check that the happy tree appears in its place.
+Click the **Green Flag** and click on the tree to check that `choose mood`{:class="block3variables"} is either `1` or `2`.
 
-![The happy tree appears when the tree is clicked.](images/step_2.gif){:width="450px"}
+![The choose mood display shows 1.](images/step_2.gif){:width="450px"}
+
+> [!TIP]
+>
+> A random number can be the same more than once. You might need to click a few times before seeing it change from `1` to `2`. 

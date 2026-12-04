@@ -1,37 +1,36 @@
-## Show the sad tree
+## Make the animation
 
-The sad tree works like the happy tree, with a message of its own.
+The happy tree swaps between its two costumes.
+
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
+
+You're still working on the **happy tree sprite**.
 
 ## Step 1
 
-Click on the **sad tree sprite**.
+Open the **Code** tab.
 
-![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
 
 ## Step 2
 
-Show the sad tree when it receives `sad mood`{:class="block3events"}.
+Change costume `10` times, with a short wait each time.
 
 ```blocks3
-+when I receive [sad mood v]
-+show
+when I receive [happy mood v]
+show
++repeat (10)
+next costume
+wait (0.2) seconds
++end
 ```
-
-## Step 3
-
-Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear again.
-
-```blocks3
-+when green flag clicked
-+hide
-```
-
-## Step 4
-
-Open **Variables** and untick `choose mood`{:class="block3variables"} to hide its display.
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree until the sad tree appears in place of the original tree.
+Click on the tree to check that the happy tree animates.
 
-![The sad tree appears when the tree is clicked.](images/step_7.gif){:width="450px"}
+![The happy tree swaps between its two costumes.](images/step_7.gif){:width="450px"}
+
+> [!TIP]
+>
+> Change the number in the `repeat`{:class="block3control"} block to make the animation longer or shorter.

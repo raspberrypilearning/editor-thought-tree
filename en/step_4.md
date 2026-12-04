@@ -1,36 +1,33 @@
-## Make the animation
+## Show the happy tree
 
-The happy tree swaps between its two costumes.
-
-![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
-
-You're still working on the **happy tree sprite**.
+The happy tree stays hidden until it receives the `happy mood`{:class="block3events"} message.
 
 ## Step 1
 
-Open the **Code** tab.
+Click on the **happy tree sprite**.
 
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+![happy tree sprite](images/happy-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-Change costume `10` times, with a short wait each time.
+Show the happy tree when it receives `happy mood`{:class="block3events"}.
 
 ```blocks3
-when I receive [happy mood v]
-show
-+repeat (10)
-next costume
-wait (0.2) seconds
-+end
++when I receive [happy mood v]
++show
+```
+
+## Step 3
+
+Hide the happy tree when the **Green Flag** is clicked, so it is ready to appear again.
+
+```blocks3
++when green flag clicked
++hide
 ```
 
 ## Now run your code
 
-Click on the tree to check that the happy tree animates.
+Click the **Green Flag** and click on the tree until `choose mood`{:class="block3variables"} is `1`, then check that the happy tree appears.
 
-![The happy tree swaps between its two costumes.](images/step_4.gif){:width="450px"}
-
-> [!TIP]
->
-> Change the number in the `repeat`{:class="block3control"} block to make the animation longer or shorter.
+![The happy tree appears when the tree is clicked.](images/step_4.gif){:width="450px"}
