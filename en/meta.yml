@@ -9,19 +9,15 @@ steps:
     completion:
       - engaged
   - title: Show the happy tree
-  - title: Make frames
   - title: Animate frames
   - title: End animation
   - title: Show the tree again
   - title: Mood variable
   - title: Choose the mood
   - title: Show the sad tree
-  - title: Paint root frames
   - title: Animate roots
   - title: End and hide sad animation
-  - title: Make a thought sprite
   - title: Say something
-  - title: Make thoughts list
   - title: Say a thought
   - title: Make the random thought
   - title: Choose a backdrop
