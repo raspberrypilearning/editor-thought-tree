@@ -14,12 +14,12 @@ Open the **Costumes** tab.
 
 ## Step 2
 
-Right-click **happy tree1** and choose **duplicate**.
+Right-click `happy tree1`{:class="block3looks"} and choose **duplicate**.
 
 ![Duplicating the happy tree1 costume.](images/duplicate-costume.gif){:width="450px"}
 
 ## Step 3
 
-Use the **Select** tool to move all the spiral a small amount in the new costume.
+Use the **Select** tool to move the spirals a small amount in the new costume.
 
 ![Moving one spiral a small amount in happy tree2.](images/move-spiral.gif){:width="450px"}

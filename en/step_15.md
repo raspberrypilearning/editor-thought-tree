@@ -16,15 +16,15 @@ Open **Variables**, then click **Make a List**.
 
 Name the list `thoughts list`{:class="block3variables"}.
 
-Select 'For all sprites', then click **OK**.
+Select **For all sprites**, then click **OK**.
 
-![The New List window with thoughts typed in.](images/thought-list.png){:width="250px"}
+![The New List window with a list name typed in.](images/thought-list.png){:width="250px"}
 
 ## Step 3
 
 Click the **+** button on the list display.
 
-![The plus button at the bottom of the thoughts list.](images/plusthoguths-ringed.png){:width="250px"}
+![The plus button at the bottom of the thoughts list.](images/plus-thoughts-ringed.png){:width="250px"}
 
 ## Step 4
 

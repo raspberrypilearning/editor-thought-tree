@@ -6,7 +6,11 @@ Make the thought tree your own.
 
 Add more thoughts to your list.
 
-Try a sentence that reads differently with each tree.
+Try a sentence that reads differently with each tree, for example:
+
+- Storms pass. Trees stay.
+- Your roots are deeper than you think.
+- You do not have to bloom all at once.
 
 ## Add a third tree
 
