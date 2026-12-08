@@ -1,44 +1,23 @@
-## Make thoughts list
+## Challenges
 
-A list holds all the thoughts the tree can say.
+Make the thought tree your own.
 
-![thoughts sprite](images/thought-sprite.png){:width="100px"}
+## Write more thoughts
 
-You're still working on the **thoughts sprite**.
+Add more thoughts to your list.
 
-## Step 1
+Try a sentence that reads differently with each tree, for example:
 
-Open **Variables**, then click **Make a List**.
+- Storms pass. Trees stay.
+- Your roots are deeper than you think.
+- You do not have to bloom all at once.
 
-![The Make a List button in Scratch.](images/make-a-list.png){:width="250px"}
+## Add a third tree
 
-## Step 2
+Draw another tree with its own costumes.
 
-Name the list `thoughts list`{:class="block3variables"}.
+Give it a new message, and add it to the random choice.
 
-Select **For all sprites**, then click **OK**.
+## Add sound
 
-![The New List window with a list name typed in.](images/thought-list.png){:width="250px"}
-
-## Step 3
-
-Click the **+** button on the list display.
-
-![The plus button at the bottom of the thoughts list.](images/plus-thoughts-ringed.png){:width="250px"}
-
-## Step 4
-
-Type a thought in the space that appears.
-
-Write your own, or use this one.
-
-- It is okay to have a wobbly day.
-
-![An empty space ready for the first thought.](images/addtextinlist.png){:width="450px"}
-
-## Step 5
-
-Add two more thoughts the same way.
-
-- Someone is glad you are here today.
-- Rest is part of growing too.
+Choose a sound for each tree, and play it when that tree appears.

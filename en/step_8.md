@@ -1,76 +1,39 @@
-## Choose the mood
+## Show the sad tree
 
-Use the random number to decide which mood the tree is in.
-
-![tree sprite](images/tree-sprite.png){:width="100px"}
-
-You're still working on the **tree sprite**.
+The sad tree works like the happy tree, with a message of its own.
 
 ## Step 1
 
-Add two empty `if then`{:class="block3control"} blocks below `hide`{:class="block3looks"}.
+Click on the **sad tree sprite**.
 
-```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-+if <> then
-+end
-+if <> then
-+end
-broadcast (happy mood v)
-```
+![sad tree sprite](images/sad-tree-sprite.png){:width="100px"}
 
 ## Step 2
 
-The first block checks whether `choose mood`{:class="block3variables"} is `1`{:class="block3operators"}, and the second checks whether it is `2`{:class="block3operators"}.
+Show the sad tree when it receives `sad mood`{:class="block3events"}.
 
 ```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-+if <(choose mood) = (1)> then
-end
-+if <(choose mood) = (2)> then
-end
-broadcast (happy mood v)
+when I receive [sad mood v]
+show
 ```
 
 ## Step 3
 
-Move the `happy mood`{:class="block3events"} broadcast inside the first `if`{:class="block3control"} block.
+Hide the sad tree when the **Green Flag** is clicked, so it is ready to appear again.
 
 ```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
+when green flag clicked
 hide
-if <(choose mood) = (1)> then
-+broadcast (happy mood v)
-end
-if <(choose mood) = (2)> then
-end
 ```
 
 ## Step 4
 
-Add a `broadcast`{:class="block3events"} block inside the second `if then`{:class="block3control"} block. Click its drop-down, choose **New message** and name it `sad mood`{:class="block3events"}.
+Open **Variables** and untick `choose mood`{:class="block3variables"} to hide its display, now that choosing a mood works.
 
-![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-```blocks3
-when this sprite clicked
-set [choose mood v] to (pick random (1) to (2))
-hide
-if <(choose mood) = (1)> then
-broadcast (happy mood v)
-end
-if <(choose mood) = (2)> then
-+broadcast (sad mood v)
-end
-```
+![The choose mood checkbox unticked in the Variables palette.](images/tickchosemood.png){:width="250px"}
 
 ## Now run your code
 
-Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is 1 the happy tree animates, and when it is 2 the **Stage** is blank. Click the **Green Flag** to bring the tree back.
+Click the **Green Flag** and click on the tree until the sad tree appears in place of the tree.
 
-![The variable shows 1 and the happy tree animates.](images/step_8.gif){:width="450px"}
+![The sad tree appears when the tree is clicked.](images/step_8.gif){:width="450px"}
