@@ -18,7 +18,7 @@ Open **Variables**, then click **Make a Variable**.
 
 Name the variable `choose mood`{:class="block3variables"}.
 
-Select 'For all sprites', then click **OK**.
+Select **For all sprites**, then click **OK**.
 
 ![Name variable button in Scratch.](images/choose-mood.png){:width="250px"}
 

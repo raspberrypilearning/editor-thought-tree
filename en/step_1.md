@@ -15,8 +15,8 @@ Click on the **tree sprite**.
 Hide the tree when it is clicked.
 
 ```blocks3
-+when this sprite clicked
-+hide
+when this sprite clicked
+hide
 ```
 
 ## Step 3
@@ -24,13 +24,13 @@ Hide the tree when it is clicked.
 Show the tree again when the **Green Flag** is clicked.
 
 ```blocks3
-+when green flag clicked
-+show
+when green flag clicked
+show
 ```
 
 ## Step 4
 
-Broadcast "happy mood" message, which will be used in the next step to change sprites.
+Add a `broadcast`{:class="block3events"} block with a new message called `happy mood`{:class="block3events"}.
 
 ```blocks3
 when this sprite clicked

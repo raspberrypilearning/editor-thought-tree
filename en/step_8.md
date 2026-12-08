@@ -29,9 +29,9 @@ The first block checks whether `choose mood`{:class="block3variables"} is `1`{:c
 when this sprite clicked
 set [choose mood v] to (pick random (1) to (2))
 hide
-if <(choose mood) = (1)> then
++if <(choose mood) = (1)> then
 end
-if <(choose mood) = (2)> then
++if <(choose mood) = (2)> then
 end
 broadcast (happy mood v)
 ```
@@ -53,15 +53,9 @@ end
 
 ## Step 4
 
-Add a `broadcast`{:class="block3events"} block to the code area.
-
-Click its drop-down, choose **New message** and name it `sad mood`{:class="block3events"}.
+Add a `broadcast`{:class="block3events"} block inside the second `if then`{:class="block3control"} block. Click its drop-down, choose **New message** and name it `sad mood`{:class="block3events"}.
 
 ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 5
-
-Drag the new broadcast inside the second `if then`{:class="block3control"} block.
 
 ```blocks3
 when this sprite clicked

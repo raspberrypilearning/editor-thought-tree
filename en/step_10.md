@@ -18,7 +18,7 @@ Right-click `sad mood1`{:class="block3looks"} and choose **duplicate**.
 
 ## Step 3
 
-Select the blue colour of the tree.
+Click the **Fill** drop-down, then use the eyedropper to pick the blue colour of the tree.
 
 ![The blue colour of the tree selected.](images/select-blue.gif){:width="450px"}
 
@@ -40,4 +40,4 @@ Duplicate `sad mood2`{:class="block3looks"}, then make the roots a little longer
 
 Repeat this until you are happy with the animation.
 
-![Sad tree costumes with longer and longer roots.](images/5sadmoodcotumes.png){:width="250px"}
+![Sad tree costumes with longer and longer roots.](images/sad-mood-costumes.png){:width="250px"}

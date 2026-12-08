@@ -13,8 +13,8 @@ Click on the **tree sprite**.
 Show this sprite when it receives `end`{:class="block3events"}.
 
 ```blocks3
-+when I receive [end v]
-+show
+when I receive [end v]
+show
 ```
 
 ## Now run your code
