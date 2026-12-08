@@ -14,7 +14,7 @@ Open the **Code** tab.
 
 ## Step 2
 
-Change costume `5` times, with a short wait each time.
+Change costume `5`{:class="block3control"} times, with a short wait each time.
 
 ```blocks3
 when I receive [sad mood v]

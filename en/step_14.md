@@ -8,7 +8,7 @@ You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Add the blocks to say a message for `3` seconds.
+Add the blocks to say a message for `3`{:class="block3looks"} seconds.
 
 ```blocks3
 +when I receive [happy mood v]
@@ -21,7 +21,7 @@ Add the blocks to say a message for `3` seconds.
 
 Move the sprite out of the way when the **Green Flag** is clicked.
 
-Type `40` in the **x** space and `80` in the **y** space, then try other numbers until the bubble sits where you want it.
+Type `40`{:class="block3motion"} in the `x`{:class="block3motion"} space and `80`{:class="block3motion"} in the `y`{:class="block3motion"} space, then try other numbers until the bubble sits where you want it.
 
 ```blocks3
 +when green flag clicked

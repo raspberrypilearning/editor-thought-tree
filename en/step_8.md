@@ -23,7 +23,7 @@ broadcast (happy mood v)
 
 ## Step 2
 
-The first block checks whether `choose mood`{:class="block3variables"} is `1`, and the second checks `if`{:class="block3control"} it is equal to `2`.
+The first block checks whether `choose mood`{:class="block3variables"} is `1`{:class="block3operators"}, and the second checks whether it is `2`{:class="block3operators"}.
 
 ```blocks3
 when this sprite clicked
@@ -38,7 +38,7 @@ broadcast (happy mood v)
 
 ## Step 3
 
-Move the `happy mood`{:class="block3events"} broadcast inside the firsts `if`{:class="block3control"} block.
+Move the `happy mood`{:class="block3events"} broadcast inside the first `if`{:class="block3control"} block.
 
 ```blocks3
 when this sprite clicked
@@ -77,6 +77,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is `1` the happy tree animates, and when it is `2` the stage is blank.
+Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is 1 the happy tree animates, and when it is 2 the **Stage** is blank.
 
 ![The variable shows 1 and the happy tree animates.](images/step_8.gif){:width="450px"}

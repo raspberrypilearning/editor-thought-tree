@@ -1,6 +1,6 @@
 ## Say a thought
 
-The thoughts sprite reads a thought from your list instead of saying Hello!.
+The thoughts sprite reads a thought from your list instead of saying `Hello!`{:class="block3looks"}.
 
 ![thoughts sprite](images/thought-sprite.png){:width="100px"}
 
@@ -8,7 +8,7 @@ You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Say the first thought in the list instead of Hello!.
+Say the first thought in the list instead of `Hello!`{:class="block3looks"}.
 
 ```blocks3
 when I receive [happy mood v]

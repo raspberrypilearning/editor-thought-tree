@@ -8,9 +8,9 @@ You're still working on the **happy tree sprite**.
 
 ## Step 1
 
-Make a new boadrt cast and name it end
+Add a `broadcast`{:class="block3events"} block and make a new message called `end`{:class="block3events"}.
 
-## Step 3
+## Step 2
 
 Hide the happy tree after the broadcast.
 

@@ -8,7 +8,7 @@ You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Change the `1` to a random number between `1` and `3`.
+Change the `1`{:class="block3variables"} to a random number between `1`{:class="block3operators"} and `3`{:class="block3operators"}.
 
 ```blocks3
 when I receive [happy mood v]
@@ -17,7 +17,7 @@ say (item (pick random (1) to (3)) of [thoughts list v]) for (3) seconds
 
 ## Step 2
 
-Replace the `3` with a `length of`{:class="block3variables"} block set to `thoughts list`{:class="block3variables"}.
+Replace the `3`{:class="block3operators"} with a `length of`{:class="block3variables"} block set to `thoughts list`{:class="block3variables"}.
 
 ```blocks3
 when I receive [happy mood v]

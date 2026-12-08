@@ -12,7 +12,7 @@ Open the **Costumes** tab.
 
 ## Step 2
 
-Right-click sad mood1 and choose **duplicate**.
+Right-click `sad mood1`{:class="block3looks"} and choose **duplicate**.
 
 ![Duplicating the sad mood1 costume.](images/duplicate-sadtree.gif){:width="450px"}
 
@@ -36,8 +36,8 @@ Use the **Brush** tool to draw small roots.
 
 ## Step 5
 
-Duplicate sad mood2, then make the roots a little longer again.
+Duplicate `sad mood2`{:class="block3looks"}, then make the roots a little longer again.
 
-Repeat this until you are happy with the animation. The example has `5` costumes.
+Repeat this until you are happy with the animation. The example has 5 costumes.
 
 ![Five costumes in the costume list.](images/5sadmoodcotumes.png){:width="250px"}
