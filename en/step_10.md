@@ -38,6 +38,6 @@ Use the **Brush** tool to draw small roots.
 
 Duplicate `sad mood2`{:class="block3looks"}, then make the roots a little longer again.
 
-Repeat this until you are happy with the animation. The example has 5 costumes.
+Repeat this until you are happy with the animation.
 
-![Five costumes in the costume list.](images/5sadmoodcotumes.png){:width="250px"}
+![Sad tree costumes with longer and longer roots.](images/5sadmoodcotumes.png){:width="250px"}

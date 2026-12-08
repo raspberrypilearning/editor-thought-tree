@@ -18,7 +18,7 @@ Name the list `thoughts list`{:class="block3variables"}.
 
 Select 'For all sprites', then click **OK**.
 
-![The New List window with thoughts typed in.](images/thought-list.png){:width="250px"}
+![The New List window with a list name typed in.](images/thought-list.png){:width="250px"}
 
 ## Step 3
 

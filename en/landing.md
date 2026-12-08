@@ -7,7 +7,7 @@ Click the **Green Flag**, then click on the tree.
 --- no-print ---
 
 <div class="scratch-preview">
-  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/PROJECT_ID/?autostart=false" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://editor.raspberrypi.org/en/embed/viewer/editor-thought-tree-complete" title="Thought tree completed project" width="485" height="402" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen> </iframe>
 </div>
 
 --- /no-print ---

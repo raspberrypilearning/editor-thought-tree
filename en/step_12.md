@@ -11,9 +11,10 @@ Broadcast `end`{:class="block3events"} and then hide the sprite.
 ```blocks3
 when I receive [sad mood v]
 show
+switch costume to (sad mood1 v)
 repeat (10)
 next costume
-wait (0.4) seconds
+wait (0.2) seconds
 end
 +broadcast (end v)
 +hide

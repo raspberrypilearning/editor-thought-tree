@@ -6,13 +6,7 @@ The happy tree sends a message when the animation finishes, then hides.
 
 You're still working on the **happy tree sprite**.
 
-## Step 1
-
-Add a `broadcast`{:class="block3events"} block and make a new message called `end`{:class="block3events"}.
-
-## Step 2
-
-Hide the happy tree after the broadcast.
+Add a `broadcast`{:class="block3events"} block with a new message called `end`{:class="block3events"}, then a `hide`{:class="block3looks"} block.
 
 ```blocks3
 when I receive [happy mood v]

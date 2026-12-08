@@ -77,6 +77,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is 1 the happy tree animates, and when it is 2 the **Stage** is blank.
+Click the **Green Flag**, then click on the tree. When `choose mood`{:class="block3variables"} is 1 the happy tree animates, and when it is 2 the **Stage** is blank. Click the **Green Flag** to bring the tree back.
 
 ![The variable shows 1 and the happy tree animates.](images/step_8.gif){:width="450px"}
