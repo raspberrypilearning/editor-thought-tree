@@ -8,11 +8,11 @@ You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Add the blocks to say a message for `3`{:class="block3looks"} seconds.
+Add the blocks to say a message for `2`{:class="block3looks"} seconds.
 
 ```blocks3
 when I receive [happy mood v]
-say [Hello!] for (3) seconds
+say [Hello!] for (2) seconds
 ```
 
 **Test:** Click the **Green Flag**, then click on the tree until the happy tree appears. The speech bubble covers the tree.
@@ -40,7 +40,7 @@ Change the message in the copy to `sad mood`{:class="block3events"}.
 
 ```blocks3
 when I receive [sad mood v]
-say [Hello!] for (3) seconds
+say [Hello!] for (2) seconds
 ```
 
 ## Now run your code

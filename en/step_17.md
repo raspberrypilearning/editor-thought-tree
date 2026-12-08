@@ -12,7 +12,7 @@ Change the `1`{:class="block3variables"} to a random number between `1`{:class="
 
 ```blocks3
 when I receive [happy mood v]
-say (item (pick random (1) to (3)) of [thoughts list v]) for (3) seconds
+say (item (pick random (1) to (3)) of [thoughts list v]) for (2) seconds
 ```
 
 ## Step 2
@@ -21,7 +21,7 @@ Replace the `3`{:class="block3operators"} with a `length of`{:class="block3varia
 
 ```blocks3
 when I receive [happy mood v]
-say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (3) seconds
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (2) seconds
 ```
 
 ## Step 3
@@ -30,7 +30,7 @@ Make the same change in your `sad mood`{:class="block3events"} script.
 
 ```blocks3
 when I receive [sad mood v]
-say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (3) seconds
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (2) seconds
 ```
 
 ## Step 4
