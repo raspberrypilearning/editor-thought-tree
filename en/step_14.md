@@ -1,27 +1,49 @@
-## Choose a backdrop
+## Add a sound
 
-A backdrop sets the scene behind the tree.
+A sound plays each time the tree shares a thought.
+
+![thoughts sprite](images/thought-sprite.png){:width="100px"}
+
+You're still working on the **thoughts sprite**.
 
 ## Step 1
 
-Click on the **Stage**.
+Open the **Sounds** tab.
 
-![stage](images/stage-sprite.png){:width="100px"}
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Click **Choose a Backdrop**.
+Click **Choose a Sound**, then pick a sound you like.
 
-![The Choose a Backdrop button.](images/choose-backdrop.png){:width="250px"}
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
 
 ## Step 3
 
-Choose a backdrop from the library.
+Open the **Code** tab.
 
-![The backdrop library.](images/backdrop-list.png){:width="450px"}
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 4
+
+Play your sound when the happy tree appears.
+
+```blocks3
+when I receive [happy mood v]
++start sound (Magic Spell v)
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (2) seconds
+```
+
+## Step 5
+
+Play it in your `sad mood`{:class="block3events"} script as well.
+
+```blocks3
+when I receive [sad mood v]
++start sound (Magic Spell v)
+say (item (pick random (1) to (length of [thoughts list v])) of [thoughts list v]) for (2) seconds
+```
 
 ## Now run your code
 
-Click the **Green Flag** and click on the tree to check that you can see both tree animations and read the thoughts against your backdrop.
-
-![The finished project with a backdrop behind the tree.](images/step_14.png){:width="450px"}
+Click the **Green Flag** and click on the tree to check that your sound plays with the thought.

@@ -20,6 +20,7 @@ steps:
   - title: Say something
   - title: Say a thought
   - title: Make the random thought
+  - title: Add a sound
   - title: Choose a backdrop
     completion:
       - internal
